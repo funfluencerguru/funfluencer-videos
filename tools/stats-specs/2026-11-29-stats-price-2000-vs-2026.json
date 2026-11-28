@@ -1,0 +1,27 @@
+{
+  "slug": "price-2000-vs-2026",
+  "date": "2026-11-29",
+  "out": "videos/2026-11-29-stats-price-2000-vs-2026.mp4",
+  "cover_out": "images/2026-11-29-stats-price-2000-vs-2026-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "money",
+  "bg": {"left_word": "2000", "right_word": "2026", "left_color": [128, 78, 36], "right_color": [26, 84, 104], "motif": "₹", "seed": 7},
+  "intro": ["2000  vs  2026", "KITNA MEHENGA HUA?", "Pillar height = how many times costlier"],
+  "header": "2000 → 2026 · KITNA MEHENGA?",
+  "outro": ["2000 → 2026", "How many times costlier?"],
+  "question": "Which jump shocked you most?",
+  "twist": ["TWIST: Income ×13 · Petrol only ×3.6", "Gold ×28 even beat Sensex ×21 (price only)"],
+  "sources": "Sources: RBI · PPAC/IOCL Delhi · PIB/NSO · BSE · bullion rates, 28 Nov 2026",
+  "value_caption": "TIMES COSTLIER",
+  "count_fmt": "×{:.1f}",
+  "pillar_icon": "coin",
+  "cover": {"title": ["2000 vs 2026", "KITNA MEHENGA?", "6 prices · then vs now"], "hero": 1, "pill": "PETROL ₹28.7 → ₹102!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "One", "big": "US DOLLAR", "sub": "IN RUPEES", "value": 2.1, "value_text": "×2.1", "icon": "dollar", "lines": ["2000  ₹45", "2026  ₹93", "RUPEE FELL"], "vname": "DOLLAR"},
+    {"small": "Petrol", "big": "1 LITRE", "sub": "DELHI PRICE", "value": 3.6, "value_text": "×3.6", "icon": "img:ph_petrol", "lines": ["2000  ₹28.70", "2026  ₹102", "PER LITRE"], "vname": "PETROL"},
+    {"small": "Average", "big": "INCOME", "sub": "PER INDIAN / YEAR", "value": 12.6, "value_text": "×12.6", "icon": "income", "lines": ["2000  ₹16,487", "2026  ₹2.08 L", "PER CAPITA"], "vname": "INCOME"},
+    {"small": "Silver", "big": "1 KG", "sub": "CHANDI", "value": 19.5, "value_text": "×19.5", "icon": "silver", "lines": ["2000  ₹7,868", "2026  ₹1.54 L", "PER KG"], "vname": "SILVER"},
+    {"small": "Stock market", "big": "SENSEX", "sub": "BSE INDEX", "value": 21.0, "value_text": "×21", "icon": "sensex", "lines": ["2000  3,972", "2026  83,339", "POINTS"], "vname": "SENSEX"},
+    {"small": "Gold", "big": "10 GRAM", "sub": "SONA 24K", "value": 28.2, "value_text": "×28", "icon": "img:ph_gold_bars", "lines": ["2000  ₹4,474", "2026  ₹1.26 L", "PER 10 G"], "vname": "GOLD"}
+  ]
+}
