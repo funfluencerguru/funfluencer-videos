@@ -1,0 +1,30 @@
+{
+  "slug": "most-subscribed-indian-channels",
+  "date": "2026-11-30",
+  "out": "videos/2026-11-30-stats-most-subscribed-indian-channels.mp4",
+  "cover_out": "images/2026-11-30-stats-most-subscribed-indian-channels-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "tech",
+  "intro": ["DESI YOUTUBE", "TOP 10 CHANNELS", "Most-subscribed Indian channels · Nov 2026"],
+  "header": "TOP 10 INDIA YOUTUBE · 2026",
+  "outro": ["DESI YOUTUBE KE KING", "Most-subscribed Indian channels, Nov 2026"],
+  "question": "Aapka favourite desi channel?",
+  "twist": ["THE TWIST:  T-Series > No.2 + No.3!", "31.7 Cr vs SET 19.0 Cr + Zee Music 12.3 Cr = 31.3 Cr"],
+  "sources": "Sources: vidIQ (28 Nov 2026) · SocialStatsIQ · Medialist · approx.",
+  "value_caption": "CRORE SUBSCRIBERS",
+  "count_fmt": "{:.1f} Cr",
+  "pillar_icon": "star",
+  "cover": {"title": ["DESI YOUTUBE KE KING", "TOP 10 CHANNELS", "India · Nov 2026"], "hero": 9, "pill": "T-SERIES 31.7 CRORE!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "TV channel", "big": "COLORS TV", "sub": "SERIALS & SHOWS", "value": 8.27, "value_text": "8.27 Cr", "icon": "glyph:CT", "lines": ["82.7 MILLION", "TV SERIALS", "NO. 10"], "vname": "COLORS"},
+    {"small": "Music label", "big": "TIPS", "sub": "TIPS OFFICIAL", "value": 8.28, "value_text": "8.28 Cr", "icon": "glyph:TP", "lines": ["82.8 MILLION", "90s HIT SONGS", "NO. 9"], "vname": "TIPS"},
+    {"small": "Music label", "big": "BHAKTI SAGAR", "sub": "T-SERIES", "value": 8.37, "value_text": "8.37 Cr", "icon": "glyph:BS", "lines": ["83.7 MILLION", "DEVOTIONAL", "NO. 8"], "vname": "BHAKTI"},
+    {"small": "Kids", "big": "CHUCHU TV", "sub": "NURSERY RHYMES", "value": 9.82, "value_text": "9.82 Cr", "icon": "glyph:CC", "lines": ["98.2 MILLION", "MADE IN CHENNAI", "NO. 7"], "vname": "CHUCHU"},
+    {"small": "TV channel", "big": "ZEE TV", "sub": "SERIALS & SHOWS", "value": 9.96, "value_text": "9.96 Cr", "icon": "glyph:ZT", "lines": ["99.6 MILLION", "TV SERIALS", "NO. 6"], "vname": "ZEE TV"},
+    {"small": "TV channel", "big": "SONY SAB", "sub": "COMEDY SHOWS", "value": 10.6, "value_text": "10.6 Cr", "icon": "glyph:SAB", "lines": ["106 MILLION", "COMEDY SHOWS", "NO. 5"], "vname": "SAB"},
+    {"small": "Movies", "big": "GOLDMINES", "sub": "HINDI DUBBED", "value": 11.1, "value_text": "11.1 Cr", "icon": "glyph:GM", "lines": ["111 MILLION", "SOUTH MOVIES", "NO. 4"], "vname": "GOLDMINES"},
+    {"small": "Music label", "big": "ZEE MUSIC", "sub": "ZEE MUSIC CO.", "value": 12.3, "value_text": "12.3 Cr", "icon": "glyph:ZM", "lines": ["123 MILLION", "FILM SONGS", "NO. 3"], "vname": "ZEE MUSIC"},
+    {"small": "TV channel", "big": "SET INDIA", "sub": "SONY TV SHOWS", "value": 19.0, "value_text": "19.0 Cr", "icon": "glyph:SET", "lines": ["190 MILLION", "SONY TV SHOWS", "NO. 2"], "vname": "SET"},
+    {"small": "Number one", "big": "T-SERIES", "sub": "MUSIC & FILMS", "value": 31.7, "value_text": "31.7 Cr", "icon": "glyph:TS", "lines": ["317 MILLION", "BOLLYWOOD MUSIC", "NO. 1"], "vname": "T-SERIES"}
+  ]
+}
