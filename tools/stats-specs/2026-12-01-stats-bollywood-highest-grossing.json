@@ -1,0 +1,30 @@
+{
+  "slug": "bollywood-highest-grossing",
+  "date": "2026-12-01",
+  "out": "videos/2026-12-01-stats-bollywood-highest-grossing.mp4",
+  "cover_out": "images/2026-12-01-stats-bollywood-highest-grossing-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "bollywood",
+  "intro": ["ALL-TIME KING", "TOP 10 HINDI FILMS", "Worldwide gross, ₹ crore · approx., 29 Nov 2026"],
+  "header": "TOP 10 HINDI FILMS · ALL-TIME",
+  "outro": ["BOX OFFICE KE BAADSHAH", "Highest-grossing Hindi films, worldwide"],
+  "question": "Kya Dangal ka record tootega?",
+  "twist": ["TWIST: Dangal's crown in danger!", "Ramayana Pt 1 only ₹183 Cr short after 25 days"],
+  "sources": "Sources: Sacnilk (29 Nov 2026) · Wikipedia list · Bollywood Hungama · approx.",
+  "value_caption": "CRORE WORLDWIDE",
+  "count_fmt": "₹{:,.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["ALL-TIME KING", "TOP 10 HINDI FILMS", "Worldwide · Nov 2026"], "hero": 9, "pill": "₹2,024 CRORE!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "2017", "big": "SECRET", "sub": "SUPERSTAR", "value": 875, "value_text": "₹875", "icon": "glyph:SS", "lines": ["₹875 CRORE", "BIG IN CHINA", "NO. 10"], "vname": "SECRET S"},
+    {"small": "2024", "big": "STREE 2", "sub": "HORROR COMEDY", "value": 912, "value_text": "₹912", "icon": "glyph:S2", "lines": ["₹912 CRORE", "HORROR COMEDY", "NO. 9"], "vname": "STREE 2"},
+    {"small": "2023", "big": "ANIMAL", "sub": "ACTION DRAMA", "value": 917, "value_text": "₹917", "icon": "glyph:AN", "lines": ["₹917 CRORE", "A-RATED HIT", "NO. 8"], "vname": "ANIMAL"},
+    {"small": "2015", "big": "BAJRANGI", "sub": "BHAIJAAN", "value": 918, "value_text": "₹918", "icon": "glyph:BB", "lines": ["₹918 CRORE", "FAMILY DRAMA", "NO. 7"], "vname": "BAJRANGI"},
+    {"small": "2023", "big": "PATHAAN", "sub": "SPY ACTION", "value": 1050, "value_text": "₹1,050", "icon": "glyph:P", "lines": ["₹1,050 CRORE", "SPY ACTION", "NO. 6"], "vname": "PATHAAN"},
+    {"small": "2023", "big": "JAWAN", "sub": "ACTION", "value": 1148, "value_text": "₹1,148", "icon": "glyph:J", "lines": ["₹1,148 CRORE", "ACTION HIT", "NO. 5"], "vname": "JAWAN"},
+    {"small": "2025", "big": "DHURANDHAR", "sub": "SPY THRILLER", "value": 1351, "value_text": "₹1,351", "icon": "glyph:D", "lines": ["₹1,351 CRORE", "PART 1", "NO. 4"], "vname": "DHURANDHR"},
+    {"small": "2026", "big": "DHURANDHAR 2", "sub": "THE REVENGE", "value": 1813, "value_text": "₹1,813", "icon": "glyph:D2", "lines": ["₹1,813 CRORE", "SEQUEL BLAST", "NO. 3"], "vname": "DHURNDHR2"},
+    {"small": "2026 · running", "big": "RAMAYANA", "sub": "PART 1", "value": 1841, "value_text": "₹1,841", "icon": "glyph:R1", "lines": ["₹1,841 CRORE", "IN 25 DAYS", "NO. 2"], "vname": "RAMAYANA"},
+    {"small": "Number one", "big": "DANGAL", "sub": "SPORTS DRAMA", "value": 2024, "value_text": "₹2,024", "icon": "glyph:DG", "lines": ["₹2,024 CRORE", "SINCE 2016", "NO. 1"], "vname": "DANGAL"}
+  ]
+}
