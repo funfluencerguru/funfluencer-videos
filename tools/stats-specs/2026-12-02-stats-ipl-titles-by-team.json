@@ -1,0 +1,30 @@
+{
+  "slug": "ipl-titles-by-team",
+  "date": "2026-12-02",
+  "out": "videos/2026-12-02-stats-ipl-titles-by-team.mp4",
+  "cover_out": "images/2026-12-02-stats-ipl-titles-by-team-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "cricket",
+  "intro": ["IPL TROPHY KING", "KISKE PAAS KITNE?", "IPL titles by team, 2008 to 2026"],
+  "header": "IPL TITLES · 2008-2026",
+  "outro": ["IPL TROPHY KING", "Titles won by all 10 teams"],
+  "question": "Next trophy kiska hoga?",
+  "twist": ["THE TWIST:  RCB waited 18 seasons...", "then won back-to-back (2025 & 2026) · 3 teams still on 0"],
+  "sources": "Sources: IPLT20.com, Business Standard, Wikipedia · 19 seasons 2008-2026",
+  "value_caption": "IPL TITLES",
+  "count_fmt": "{:.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["IPL TROPHY KING", "TITLES BY TEAM", "2008 to 2026"], "hero": 9, "pill": "5 TROPHIES EACH!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "Since 2022", "big": "LUCKNOW", "sub": "SUPER GIANTS", "value": 0, "value_text": "0", "icon": "glyph:LSG", "lines": ["NO FINAL YET", "NEWEST TEAM", "WAITING..."], "vname": "LSG"},
+    {"small": "Since 2008", "big": "PUNJAB", "sub": "KINGS", "value": 0, "value_text": "0", "icon": "glyph:PBK", "lines": ["2 FINALS LOST", "2014 & 2025", "SO CLOSE!"], "vname": "PUNJAB"},
+    {"small": "Since 2008", "big": "DELHI", "sub": "CAPITALS", "value": 0, "value_text": "0", "icon": "glyph:DC", "lines": ["1 FINAL LOST", "2020", "STILL WAITING"], "vname": "DELHI"},
+    {"small": "Orange army", "big": "HYDERABAD", "sub": "SUNRISERS", "value": 1, "value_text": "1", "icon": "glyph:SRH", "lines": ["WON 2016", "2 FINALS LOST", "2018 & 2024"], "vname": "SRH"},
+    {"small": "First champion", "big": "RAJASTHAN", "sub": "ROYALS", "value": 1, "value_text": "1", "icon": "glyph:RR", "lines": ["WON 2008", "FIRST EVER", "IPL WINNER"], "vname": "RR"},
+    {"small": "Debut winner", "big": "GUJARAT", "sub": "TITANS", "value": 1, "value_text": "1", "icon": "glyph:GT", "lines": ["WON 2022", "IN 1ST SEASON!", "3 FINALS"], "vname": "GT"},
+    {"small": "Ee sala cup!", "big": "BENGALURU", "sub": "ROYAL CHALLENGERS", "value": 2, "value_text": "2", "icon": "glyph:RCB", "lines": ["WON 2025, 2026", "BACK-TO-BACK", "5 FINALS"], "vname": "RCB"},
+    {"small": "Korbo lorbo", "big": "KOLKATA", "sub": "KNIGHT RIDERS", "value": 3, "value_text": "3", "icon": "glyph:KKR", "lines": ["2012, 2014", "2024", "4 FINALS"], "vname": "KKR"},
+    {"small": "Paltan", "big": "MUMBAI", "sub": "INDIANS", "value": 5, "value_text": "5", "icon": "glyph:MI", "lines": ["2013 2015 2017", "2019 2020", "JOINT NO. 1"], "vname": "MUMBAI"},
+    {"small": "Whistle podu", "big": "CHENNAI", "sub": "SUPER KINGS", "value": 5, "value_text": "5", "icon": "glyph:CSK", "lines": ["2010 2011 2018", "2021 2023", "10 FINALS!"], "vname": "CHENNAI"}
+  ]
+}
