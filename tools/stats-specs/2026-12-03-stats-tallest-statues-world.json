@@ -1,0 +1,30 @@
+{
+  "slug": "tallest-statues-world",
+  "date": "2026-12-03",
+  "out": "videos/2026-12-03-stats-tallest-statues-world.mp4",
+  "cover_out": "images/2026-12-03-stats-tallest-statues-world-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "space",
+  "intro": ["SABSE UNCHI", "DUNIYA KI MURTI", "Top 10 tallest statues (metres)"],
+  "header": "TOP 10 · TALLEST STATUES",
+  "outro": ["TALLEST STATUES", "Top 10 in the world (metres)"],
+  "question": "Aapne kaunsi dekhi hai?",
+  "twist": ["THE TWIST:  India owns No. 1 AND No. 4", "Statue of Unity = 4x the Statue of Liberty figure"],
+  "sources": "Sources: Wikipedia list (Oct 2026) via AllTheTopTen · WorldAtlas · statue only, no base",
+  "value_caption": "METRES TALL",
+  "count_fmt": "{:.0f} m",
+  "pillar_icon": "star",
+  "cover": {"title": ["SABSE UNCHI", "STATUES", "Top 10 in the world"], "hero": 9, "pill": "INDIA IS NO. 1!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "Hokkaido", "big": "DAI KANNON", "sub": "JAPAN", "value": 88, "value_text": "88 m", "icon": "flag:JPN", "lines": ["KITA NO MIYAKO", "PARK, ASHIBETSU", "BUILT 1989"], "vname": "KANNON"},
+    {"small": "Sendai", "big": "DAIKANNON", "sub": "JAPAN", "value": 92, "value_text": "92 m", "icon": "flag:JPN", "lines": ["100 m WITH BASE", "SENDAI CITY", "BUILT 1991"], "vname": "SENDAI"},
+    {"small": "Ang Thong", "big": "GREAT BUDDHA", "sub": "THAILAND", "value": 92, "value_text": "92 m", "icon": "img:ph_statue_great_buddha_thailand", "lines": ["63 m WIDE!", "WAT MUANG", "BUILT 2008"], "vname": "THAI"},
+    {"small": "Chonburi", "big": "MOTHER OF ASIA", "sub": "THAILAND", "value": 98, "value_text": "98 m", "icon": "glyph:TH", "lines": ["TOWER OF PEACE", "98.2 m", "BUILT 2021"], "vname": "M. ASIA"},
+    {"small": "Changsha", "big": "GUISHAN", "sub": "GUANYIN · CHINA", "value": 99, "value_text": "99 m", "icon": "flag:CHN", "lines": ["GILDED BRONZE", "HUNAN", "BUILT 2009"], "vname": "GUISHAN"},
+    {"small": "Ushiku", "big": "DAIBUTSU", "sub": "JAPAN", "value": 100, "value_text": "100 m", "icon": "img:ph_statue_ushiku", "lines": ["120 m WITH BASE", "BRONZE", "BUILT 1993"], "vname": "USHIKU"},
+    {"small": "Nathdwara", "big": "STATUE OF", "sub": "BELIEF · INDIA", "value": 106, "value_text": "106 m", "icon": "flag:IND", "lines": ["RAJASTHAN", "OPENED 2022", "INDIA NO. 2"], "vname": "BELIEF"},
+    {"small": "Monywa", "big": "LAYKYUN", "sub": "SEKKYA · MYANMAR", "value": 116, "value_text": "116 m", "icon": "img:ph_statue_laykyun", "lines": ["115.8 m", "SAGAING", "BUILT 2008"], "vname": "LAYKYUN"},
+    {"small": "Lushan", "big": "SPRING TEMPLE", "sub": "BUDDHA · CHINA", "value": 128, "value_text": "128 m", "icon": "img:ph_statue_spring_temple", "lines": ["HENAN", "NO. 1 TILL 2018", "BUILT 2008"], "vname": "SPRING"},
+    {"small": "Gujarat", "big": "STATUE OF", "sub": "UNITY · INDIA", "value": 182, "value_text": "182 m", "icon": "img:ph_statue_unity", "lines": ["240 m WITH BASE", "SARDAR PATEL", "OPENED 2018"], "vname": "UNITY"}
+  ]
+}
