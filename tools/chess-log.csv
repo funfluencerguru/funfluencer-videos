@@ -1,2 +1,3 @@
 date,fen,side,mate_in,solution,slug
 2026-11-25,r4r1k/pp1bNppp/1qn1p3/8/7Q/2PR4/PPB2PPP/6K1 w - - 0 1,white,2,1. Qxh7+ Kxh7 2. Rh3#,mate-in-2-white
+2026-12-02,r4rk1/pp1b1ppp/1q2p3/8/Q1B1P3/2N5/PPP2nPP/3R1RK1 b - - 0 1,black,3,1... Nh3+ 2. Kh1 Qg1+ 3. Rxg1 Nf2#,mate3-black-smothered
