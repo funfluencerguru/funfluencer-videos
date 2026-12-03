@@ -1,0 +1,30 @@
+{
+  "slug": "india-longest-rivers",
+  "date": "2026-12-04",
+  "out": "videos/2026-12-04-stats-india-longest-rivers.mp4",
+  "cover_out": "images/2026-12-04-stats-india-longest-rivers-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "geo",
+  "intro": ["SABSE LAMBI", "BHARAT KI NADIYAN", "Top 10 longest rivers (km in India)"],
+  "header": "TOP 10 · LONGEST RIVERS",
+  "outro": ["LONGEST RIVERS", "Top 10 of India (km in India)"],
+  "question": "Aapke shehar mein kaunsi nadi?",
+  "twist": ["THE TWIST:  Indus & Brahmaputra", "are longer than Ganga overall: 3,180 & 2,900 km"],
+  "sources": "Sources: India-WRIS · NCERT via Vajiram & Ravi, Prelims.ai, Adda247 · approx. km",
+  "value_caption": "KM IN INDIA",
+  "count_fmt": "{:,.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["SABSE LAMBI", "NADIYAN", "Top 10 rivers of India"], "hero": 9, "pill": "GANGA = 2,525 KM!", "question": "Guess No. 2?"},
+  "items": [
+    {"small": "Ends in", "big": "TAPI", "sub": "ARABIAN SEA", "value": 724, "value_text": "724", "icon": "img:ph_river_tapi", "lines": ["MP · MH · GUJ", "FLOWS WEST", "SURAT CITY"], "vname": "TAPI"},
+    {"small": "Ends in", "big": "KAVERI", "sub": "BAY OF BENGAL", "value": 800, "value_text": "800", "icon": "img:ph_river_kaveri", "lines": ["TALAKAVERI", "KARNATAKA", "TAMIL NADU"], "vname": "KAVERI"},
+    {"small": "Ends in", "big": "MAHANADI", "sub": "BAY OF BENGAL", "value": 851, "value_text": "851", "icon": "img:ph_river_mahanadi", "lines": ["CHHATTISGARH", "ODISHA", "HIRAKUD DAM"], "vname": "MAHANADI"},
+    {"small": "Inside India", "big": "BRAHMAPUTRA", "sub": "2,900 KM TOTAL", "value": 916, "value_text": "916", "icon": "img:ph_river_brahmaputra", "lines": ["FROM TIBET", "ARUNACHAL", "ASSAM"], "vname": "BRAHMA"},
+    {"small": "Inside India", "big": "INDUS", "sub": "3,180 KM TOTAL", "value": 1114, "value_text": "1,114", "icon": "img:ph_river_indus", "lines": ["SINDHU NADI", "LADAKH", "FROM TIBET"], "vname": "INDUS"},
+    {"small": "Ends in", "big": "NARMADA", "sub": "ARABIAN SEA", "value": 1312, "value_text": "1,312", "icon": "img:ph_river_narmada", "lines": ["MP · GUJARAT", "FLOWS WEST", "AMARKANTAK"], "vname": "NARMADA"},
+    {"small": "Joins Ganga", "big": "YAMUNA", "sub": "AT PRAYAGRAJ", "value": 1376, "value_text": "1,376", "icon": "img:ph_river_yamuna", "lines": ["DELHI · AGRA", "YAMUNOTRI", "LONGEST TRIB."], "vname": "YAMUNA"},
+    {"small": "Ends in", "big": "KRISHNA", "sub": "BAY OF BENGAL", "value": 1400, "value_text": "1,400", "icon": "img:ph_river_krishna", "lines": ["MH · KA · TG", "ANDHRA", "MAHABALESHWAR"], "vname": "KRISHNA"},
+    {"small": "Dakshin Ganga", "big": "GODAVARI", "sub": "BAY OF BENGAL", "value": 1465, "value_text": "1,465", "icon": "img:ph_river_godavari", "lines": ["FROM NASHIK", "NO. 1 SOUTH", "MH · TG · AP"], "vname": "GODAVARI"},
+    {"small": "India's No. 1", "big": "GANGA", "sub": "BAY OF BENGAL", "value": 2525, "value_text": "2,525", "icon": "img:ph_river_ganga", "lines": ["GANGOTRI", "UK · UP · BIHAR", "WB DELTA"], "vname": "GANGA"}
+  ]
+}
