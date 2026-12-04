@@ -1,0 +1,30 @@
+{
+  "slug": "fastest-animals",
+  "date": "2026-12-05",
+  "out": "videos/2026-12-05-stats-fastest-animals.mp4",
+  "cover_out": "images/2026-12-05-stats-fastest-animals-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "geo",
+  "intro": ["SPEED KE KING", "SABSE TEZ JANWAR", "10 speed champions (top speed km/h)"],
+  "header": "TOP 10 · FASTEST ANIMALS",
+  "outro": ["FASTEST ANIMALS", "10 champions · top speed km/h"],
+  "question": "Kaunsa number shock laga?",
+  "twist": ["THE TWIST:  Falcon dive = 3.7x cheetah", "India's blackbuck outruns a lion · sailfish = claim"],
+  "sources": "Sources: Wikipedia Fastest animals · Britannica · lion GPS study · approx. km/h",
+  "value_caption": "KM/H TOP SPEED",
+  "count_fmt": "{:,.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["SABSE TEZ", "JANWAR", "10 speed champions"], "hero": 9, "pill": "389 KM/H DIVE!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "Fastest dog", "big": "GREYHOUND", "sub": "SPRINT", "value": 70, "value_text": "70", "icon": "img:ph_animal_greyhound", "lines": ["RACING DOG", "43 MPH", "SHORT SPRINT"], "vname": "GREYHOUND"},
+    {"small": "Bird on land", "big": "OSTRICH", "sub": "CAN'T FLY", "value": 70.5, "value_text": "70", "icon": "img:ph_animal_ostrich", "lines": ["2 TOES ONLY", "5 M STRIDE", "AFRICA"], "vname": "OSTRICH"},
+    {"small": "Jungle ka raja", "big": "LION", "sub": "GPS MAX", "value": 74, "value_text": "74", "icon": "img:ph_animal_lion", "lines": ["BOTSWANA GPS", "USUAL ~50", "SHORT BURST"], "vname": "LION"},
+    {"small": "India's own", "big": "BLACKBUCK", "sub": "KALA HIRAN", "value": 80, "value_text": "80", "icon": "img:ph_animal_blackbuck", "lines": ["80 FOR 1.5 KM", "RAJASTHAN", "ANTELOPE"], "vname": "BLACKBUCK"},
+    {"small": "Race horse", "big": "QUARTER HORSE", "sub": "SPRINT KING", "value": 88, "value_text": "88", "icon": "img:ph_animal_horse", "lines": ["QUARTER MILE", "88.5 KM/H", "USA BREED"], "vname": "HORSE"},
+    {"small": "Long distance", "big": "PRONGHORN", "sub": "N. AMERICA", "value": 88.5, "value_text": "88", "icon": "img:ph_animal_pronghorn", "lines": ["NON-STOP", "BEST STAMINA", "NOT A DEER"], "vname": "PRONGHORN"},
+    {"small": "Land No. 1", "big": "CHEETAH", "sub": "MAX MEASURED", "value": 104, "value_text": "104", "icon": "img:ph_animal_cheetah", "lines": ["FASTEST LAND", "KUNO, MP", "20-SEC BURST"], "vname": "CHEETAH"},
+    {"small": "Ocean No. 1", "big": "SAILFISH", "sub": "CLAIMED SPEED", "value": 110, "value_text": "110", "icon": "img:ph_animal_sailfish", "lines": ["CLAIMED 110", "STUDY: < 60", "BIG FIN SAIL"], "vname": "SAILFISH"},
+    {"small": "Hunting dive", "big": "GOLDEN EAGLE", "sub": "DIVE SPEED", "value": 320, "value_text": "320", "icon": "img:ph_animal_eagle", "lines": ["DIVE UP TO", "320 KM/H", "HIMALAYAS"], "vname": "EAGLE"},
+    {"small": "World No. 1", "big": "PEREGRINE", "sub": "FALCON DIVE", "value": 389, "value_text": "389", "icon": "img:ph_animal_falcon", "lines": ["STOOP DIVE", "389 KM/H", "3.7X CHEETAH"], "vname": "FALCON"}
+  ]
+}
