@@ -1,0 +1,30 @@
+{
+  "slug": "test-most-wickets",
+  "date": "2026-12-06",
+  "out": "videos/2026-12-06-stats-test-most-wickets.mp4",
+  "cover_out": "images/2026-12-06-stats-test-most-wickets-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "cricket",
+  "intro": ["WICKET KING", "TEST CRICKET TOP 10", "Most Test wickets of all time"],
+  "header": "MOST TEST WICKETS · TOP 10",
+  "outro": ["TEST WICKET KINGS", "Top 10 of all time"],
+  "question": "Your favourite bowler kaun?",
+  "twist": ["THE TWIST:  800th wicket = LAST ball!", "Murali got No. 800 with his final Test delivery (2010)"],
+  "sources": "Sources: ESPNcricinfo, Wikipedia, Howstat, ICC · as of 5 Dec 2026",
+  "value_caption": "TEST WICKETS",
+  "count_fmt": "{:.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["WICKET KING", "MOST TEST WICKETS", "Top 10 of all time"], "hero": 9, "pill": "800 WICKETS!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "Left-arm king", "big": "STARC", "sub": "AUSTRALIA", "value": 460, "value_text": "460", "icon": "flag:AUS", "lines": ["STILL PLAYING", "PASSED KAPIL", "& STEYN 2026"], "vname": "STARC"},
+    {"small": "First to 500", "big": "WALSH", "sub": "WEST INDIES", "value": 519, "value_text": "519", "icon": "flag:WI", "lines": ["132 TESTS", "1984-2001", "FAST BOWLER"], "vname": "WALSH"},
+    {"small": "Ash anna", "big": "ASHWIN", "sub": "INDIA", "value": 537, "value_text": "537", "icon": "flag:IND", "lines": ["106 TESTS", "2011-2024", "OFF-SPINNER"], "vname": "ASHWIN"},
+    {"small": "Pigeon", "big": "McGRATH", "sub": "AUSTRALIA", "value": 563, "value_text": "563", "icon": "flag:AUS", "lines": ["124 TESTS", "1993-2007", "FAST BOWLER"], "vname": "McGRATH"},
+    {"small": "GOAT off-spin", "big": "LYON", "sub": "AUSTRALIA", "value": 577, "value_text": "577", "icon": "flag:AUS", "lines": ["145 TESTS", "STILL PLAYING", "OFF-SPINNER"], "vname": "LYON"},
+    {"small": "Swing master", "big": "BROAD", "sub": "ENGLAND", "value": 604, "value_text": "604", "icon": "flag:ENG", "lines": ["167 TESTS", "2007-2023", "FAST BOWLER"], "vname": "BROAD"},
+    {"small": "Jumbo", "big": "KUMBLE", "sub": "INDIA", "value": 619, "value_text": "619", "icon": "flag:IND", "lines": ["132 TESTS", "1990-2008", "10 IN 1 INNINGS"], "vname": "KUMBLE"},
+    {"small": "Jimmy", "big": "ANDERSON", "sub": "ENGLAND", "value": 704, "value_text": "704", "icon": "flag:ENG", "lines": ["188 TESTS", "2003-2024", "FAST BOWLER"], "vname": "ANDERSON"},
+    {"small": "Spin wizard", "big": "WARNE", "sub": "AUSTRALIA", "value": 708, "value_text": "708", "icon": "flag:AUS", "lines": ["145 TESTS", "1992-2007", "LEG-SPINNER"], "vname": "WARNE"},
+    {"small": "No. 1 forever?", "big": "MURALI", "sub": "SRI LANKA", "value": 800, "value_text": "800", "icon": "flag:SL", "lines": ["133 TESTS", "1992-2010", "OFF-SPINNER"], "vname": "MURALI"}
+  ]
+}
