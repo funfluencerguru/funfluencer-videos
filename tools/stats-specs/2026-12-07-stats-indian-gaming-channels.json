@@ -1,0 +1,30 @@
+{
+  "slug": "indian-gaming-channels",
+  "date": "2026-12-07",
+  "out": "videos/2026-12-07-stats-indian-gaming-channels.mp4",
+  "cover_out": "images/2026-12-07-stats-indian-gaming-channels-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "tech",
+  "intro": ["DESI GAMERS", "TOP 10 CHANNELS", "Most-subscribed Indian gaming channels · Dec 2026"],
+  "header": "TOP 10 INDIAN GAMING YOUTUBE",
+  "outro": ["DESI GAMING KE KING", "Indian gaming channels, Dec 2026"],
+  "question": "Aapka favourite gamer kaun?",
+  "twist": ["THE TWIST:  2 Indians in world gaming top 10!", "Techno Gamerz No. 6 & Total Gaming No. 9 globally"],
+  "sources": "Sources: vidIQ gaming ranking (5 Dec 2026) · Social Blade · approx.",
+  "value_caption": "CRORE SUBSCRIBERS",
+  "count_fmt": "{:.2f} Cr",
+  "pillar_icon": "star",
+  "cover": {"title": ["DESI GAMING KE KING", "TOP 10 CHANNELS", "India · Dec 2026"], "hero": 9, "pill": "5.41 CRORE SUBS!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "Gaming", "big": "LOKESH GAMER", "sub": "MOBILE GAMES", "value": 1.65, "value_text": "1.65 Cr", "icon": "glyph:LG", "lines": ["16.5 MILLION", "MOBILE GAMES", "NO. 10"], "vname": "LOKESH"},
+    {"small": "Gaming", "big": "DESI GAMERS", "sub": "FREE FIRE", "value": 1.78, "value_text": "1.78 Cr", "icon": "glyph:DG", "lines": ["17.8 MILLION", "FREE FIRE", "NO. 9"], "vname": "DESI GAMERS"},
+    {"small": "Gaming", "big": "MYTHPAT", "sub": "FUN GAMEPLAY", "value": 1.79, "value_text": "1.79 Cr", "icon": "glyph:MP", "lines": ["17.9 MILLION", "FUN GAMEPLAY", "NO. 8"], "vname": "MYTHPAT"},
+    {"small": "Gaming", "big": "NITIN FREE FIRE", "sub": "FREE FIRE", "value": 1.89, "value_text": "1.89 Cr", "icon": "glyph:NF", "lines": ["18.9 MILLION", "FREE FIRE", "NO. 7"], "vname": "NITIN"},
+    {"small": "Game channel", "big": "FREE FIRE INDIA", "sub": "OFFICIAL", "value": 1.90, "value_text": "1.90 Cr", "icon": "glyph:FF", "lines": ["19.0 MILLION", "GAME OFFICIAL", "NO. 6"], "vname": "FF INDIA"},
+    {"small": "Gaming", "big": "GYAN GAMING", "sub": "FREE FIRE", "value": 1.97, "value_text": "1.97 Cr", "icon": "glyph:GG", "lines": ["19.7 MILLION", "FREE FIRE", "NO. 5"], "vname": "GYAN"},
+    {"small": "Gaming", "big": "TONDE GAMER", "sub": "FREE FIRE", "value": 1.98, "value_text": "1.98 Cr", "icon": "glyph:TG", "lines": ["19.8 MILLION", "FREE FIRE", "NO. 4"], "vname": "TONDE"},
+    {"small": "Gaming", "big": "AS GAMING", "sub": "FREE FIRE", "value": 2.07, "value_text": "2.07 Cr", "icon": "glyph:AS", "lines": ["20.7 MILLION", "FREE FIRE", "NO. 3"], "vname": "AS GAMING"},
+    {"small": "Gaming", "big": "TOTAL GAMING", "sub": "AJJUBHAI", "value": 4.60, "value_text": "4.60 Cr", "icon": "glyph:TOG", "lines": ["46.0 MILLION", "WORLD NO. 9", "NO. 2"], "vname": "TOTAL"},
+    {"small": "Number one", "big": "TECHNO GAMERZ", "sub": "UJJWAL", "value": 5.41, "value_text": "5.41 Cr", "icon": "glyph:TGZ", "lines": ["54.1 MILLION", "WORLD NO. 6", "NO. 1"], "vname": "TECHNO"}
+  ]
+}
