@@ -1,0 +1,179 @@
+{
+  "slug": "india-tallest-buildings",
+  "date": "2026-12-08",
+  "out": "videos/2026-12-08-stats-india-tallest-buildings.mp4",
+  "cover_out": "images/2026-12-08-stats-india-tallest-buildings-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "city",
+  "intro": [
+    "SABSE UNCHI",
+    "INDIA KI BUILDINGS",
+    "Top 10 tallest completed (metres)"
+  ],
+  "header": "TOP 10 · TALLEST BUILDINGS",
+  "outro": [
+    "TALLEST BUILDINGS",
+    "Top 10 in India (metres)"
+  ],
+  "question": "Aap kitni oonchi building mein gaye ho?",
+  "twist": [
+    "THE TWIST:  All 10 are in MUMBAI!",
+    "5 Lodha towers tie at exactly 268 m"
+  ],
+  "sources": "Sources: Wikipedia tallest buildings in India (2026) · Skyscraper Center · completed towers, roof height",
+  "value_caption": "METRES TALL",
+  "count_fmt": "{:.0f} m",
+  "pillar_icon": "star",
+  "cover": {
+    "title": [
+      "SABSE UNCHI",
+      "BUILDINGS",
+      "Top 10 in India"
+    ],
+    "hero": 9,
+    "pill": "ALL 10 IN MUMBAI!",
+    "question": "Guess No. 1?"
+  },
+  "items": [
+    {
+      "small": "Lodha",
+      "big": "KIARA",
+      "sub": "LOWER PAREL",
+      "value": 268,
+      "value_text": "268 m",
+      "icon": "building",
+      "lines": [
+        "76 FLOORS",
+        "LODHA PARK",
+        "BUILT 2021"
+      ],
+      "vname": "KIARA"
+    },
+    {
+      "small": "Lodha",
+      "big": "PARKSIDE",
+      "sub": "LOWER PAREL",
+      "value": 268,
+      "value_text": "268 m",
+      "icon": "building",
+      "lines": [
+        "76 FLOORS",
+        "LODHA PARK",
+        "BUILT 2021"
+      ],
+      "vname": "PARKSIDE"
+    },
+    {
+      "small": "Lodha",
+      "big": "ALLURA",
+      "sub": "LOWER PAREL",
+      "value": 268,
+      "value_text": "268 m",
+      "icon": "building",
+      "lines": [
+        "76 FLOORS",
+        "LODHA PARK",
+        "BUILT 2021"
+      ],
+      "vname": "ALLURA"
+    },
+    {
+      "small": "Lodha",
+      "big": "MARQUISE",
+      "sub": "LOWER PAREL",
+      "value": 268,
+      "value_text": "268 m",
+      "icon": "building",
+      "lines": [
+        "76 FLOORS",
+        "LODHA PARK",
+        "BUILT 2021"
+      ],
+      "vname": "MARQUISE"
+    },
+    {
+      "small": "Lodha",
+      "big": "TRUMP",
+      "sub": "TOWER · WORLI",
+      "value": 268,
+      "value_text": "268 m",
+      "icon": "building",
+      "lines": [
+        "76 FLOORS",
+        "LODHA",
+        "BUILT 2020"
+      ],
+      "vname": "T. TOWER"
+    },
+    {
+      "small": "Lodha",
+      "big": "WORLD VIEW",
+      "sub": "LOWER PAREL",
+      "value": 277.6,
+      "value_text": "278 m",
+      "icon": "building",
+      "lines": [
+        "277.6 m",
+        "73 FLOORS",
+        "BUILT 2020"
+      ],
+      "vname": "W. VIEW"
+    },
+    {
+      "small": "Lodha",
+      "big": "WORLD ONE",
+      "sub": "LOWER PAREL",
+      "value": 280.2,
+      "value_text": "280 m",
+      "icon": "building",
+      "lines": [
+        "280.2 m",
+        "76 FLOORS",
+        "NO. 1 IN 2020"
+      ],
+      "vname": "WORLD ONE"
+    },
+    {
+      "small": "Piramal Aranya",
+      "big": "ARAV",
+      "sub": "BYCULLA",
+      "value": 282.2,
+      "value_text": "282 m",
+      "icon": "building",
+      "lines": [
+        "282.2 m",
+        "83 FLOORS",
+        "BUILT 2022"
+      ],
+      "vname": "ARAV"
+    },
+    {
+      "small": "Palais",
+      "big": "ROYALE",
+      "sub": "WORLI",
+      "value": 297.5,
+      "value_text": "298 m",
+      "icon": "building",
+      "lines": [
+        "297.5 m",
+        "84 FLOORS",
+        "DONE 2026"
+      ],
+      "vname": "PALAIS"
+    },
+    {
+      "small": "Lokhandwala",
+      "big": "MINERVA",
+      "sub": "MAHALAXMI",
+      "value": 301,
+      "value_text": "301 m",
+      "icon": "building",
+      "lines": [
+        "78 FLOORS",
+        "INDIA'S NO. 1",
+        "BUILT 2023"
+      ],
+      "vname": "MINERVA"
+    }
+  ]
+}
