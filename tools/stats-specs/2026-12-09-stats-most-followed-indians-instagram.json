@@ -1,0 +1,30 @@
+{
+  "slug": "most-followed-indians-instagram",
+  "date": "2026-12-09",
+  "out": "videos/2026-12-09-stats-most-followed-indians-instagram.mp4",
+  "cover_out": "images/2026-12-09-stats-most-followed-indians-instagram-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "tech",
+  "intro": ["INSTA KINGS", "INDIA KE TOP 10", "Most-followed Indians on Instagram (approx.)"],
+  "header": "TOP 10 INDIANS ON INSTAGRAM",
+  "outro": ["INSTA KINGS", "Most-followed Indians on Instagram"],
+  "question": "Aap inmein se kisko follow karte ho?",
+  "twist": ["THE TWIST:  Kohli = 2.5x No. 2!", "6 of the top 10 are actresses · No. 3 & 4 tied"],
+  "sources": "Sources: TrendingPunjabi (22 Nov 2026), Hafi (2 Nov 2026), Modash · approx.",
+  "value_caption": "CRORE FOLLOWERS",
+  "count_fmt": "{:.1f} Cr",
+  "pillar_icon": "star",
+  "cover": {"title": ["INSTA KINGS", "TOP 10 INDIANS", "most followers 2026"], "hero": 9, "pill": "27 CRORE FOLLOWERS!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "Actor", "big": "JACQUELINE", "sub": "J. FERNANDEZ", "value": 6.74, "value_text": "6.7 Cr", "icon": "glyph:JF", "lines": ["~67 MILLION", "BOLLYWOOD", "NO. 10"], "vname": "JACQUI"},
+    {"small": "Actor", "big": "SALMAN KHAN", "sub": "BHAIJAAN", "value": 7.28, "value_text": "7.3 Cr", "icon": "glyph:SK", "lines": ["~73 MILLION", "TOP MALE STAR", "NO. 9"], "vname": "SALMAN"},
+    {"small": "Singer", "big": "NEHA KAKKAR", "sub": "NO. 1 SINGER", "value": 7.58, "value_text": "7.6 Cr", "icon": "glyph:NK", "lines": ["~76 MILLION", "TOP SINGER", "NO. 8"], "vname": "NEHA"},
+    {"small": "Actor", "big": "DEEPIKA", "sub": "DEEPIKA PADUKONE", "value": 7.79, "value_text": "7.8 Cr", "icon": "glyph:DP", "lines": ["~78 MILLION", "BOLLYWOOD", "NO. 7"], "vname": "DEEPIKA"},
+    {"small": "Actor", "big": "KATRINA", "sub": "KATRINA KAIF", "value": 7.87, "value_text": "7.9 Cr", "icon": "glyph:KK", "lines": ["~79 MILLION", "BOLLYWOOD", "NO. 6"], "vname": "KATRINA"},
+    {"small": "Actor", "big": "ALIA BHATT", "sub": "BOLLYWOOD", "value": 8.51, "value_text": "8.5 Cr", "icon": "glyph:AB", "lines": ["~85 MILLION", "BOLLYWOOD", "NO. 5"], "vname": "ALIA"},
+    {"small": "Actor", "big": "PRIYANKA", "sub": "PRIYANKA CHOPRA", "value": 9.26, "value_text": "9.3 Cr", "icon": "glyph:PC", "lines": ["~93 MILLION", "DESI GIRL", "NO. 4"], "vname": "PRIYANKA"},
+    {"small": "Actor", "big": "SHRADDHA", "sub": "SHRADDHA KAPOOR", "value": 9.27, "value_text": "9.3 Cr", "icon": "glyph:SH", "lines": ["~93 MILLION", "TOP ACTRESS", "NO. 3"], "vname": "SHRADDHA"},
+    {"small": "Prime Minister", "big": "N. MODI", "sub": "NARENDRA MODI", "value": 10.69, "value_text": "10.7 Cr", "icon": "glyph:NM", "lines": ["~107 MILLION", "INSTAGRAM", "NO. 2"], "vname": "MODI"},
+    {"small": "Cricketer", "big": "VIRAT KOHLI", "sub": "KING KOHLI", "value": 27.07, "value_text": "27.1 Cr", "icon": "glyph:VK", "lines": ["~271 MILLION", "INDIA'S NO. 1", "NO. 1"], "vname": "VIRAT"}
+  ]
+}
