@@ -1,0 +1,28 @@
+{
+  "slug": "olympic-medals-india",
+  "date": "2026-12-10",
+  "out": "videos/2026-12-10-stats-olympic-medals-india.mp4",
+  "cover_out": "images/2026-12-10-stats-olympic-medals-india-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "sports",
+  "intro": ["MEDAL RACE", "INDIA AT OLYMPICS", "India's medals at each Games, 1996-2024"],
+  "header": "INDIA OLYMPIC MEDALS · GAMES",
+  "outro": ["INDIA'S MEDAL RACE", "Atlanta 1996 to Paris 2024"],
+  "question": "LA 2028 mein kitne medals?",
+  "twist": ["THE TWIST:  1 medal → 7 medals!", "3 Games in a row with just 1 medal (1996-2004)"],
+  "sources": "Sources: Olympics.com, ESPN, AIR News · India: 41 medals all-time",
+  "value_caption": "MEDALS",
+  "count_fmt": "{:.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["MEDAL RACE", "INDIA AT OLYMPICS", "8 Games · 1996 to 2024"], "hero": 7, "pill": "BEST: 7 MEDALS!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "1996", "big": "ATLANTA", "sub": "USA", "value": 1, "value_text": "1", "icon": "flag:USA", "lines": ["0G 0S 1B", "LEANDER PAES", "TENNIS"], "vname": "ATLANTA"},
+    {"small": "2000", "big": "SYDNEY", "sub": "AUSTRALIA", "value": 1, "value_text": "1", "icon": "flag:AUS", "lines": ["0G 0S 1B", "MALLESWARI", "WEIGHTLIFTING"], "vname": "SYDNEY"},
+    {"small": "2004", "big": "ATHENS", "sub": "GREECE", "value": 1, "value_text": "1", "icon": "flag:GRE", "lines": ["0G 1S 0B", "RATHORE", "SHOOTING"], "vname": "ATHENS"},
+    {"small": "2016", "big": "RIO", "sub": "BRAZIL", "value": 2, "value_text": "2", "icon": "flag:BRA", "lines": ["0G 1S 1B", "SINDHU, SAKSHI", "BOTH WOMEN!"], "vname": "RIO"},
+    {"small": "2008", "big": "BEIJING", "sub": "CHINA", "value": 3, "value_text": "3", "icon": "flag:CHN", "lines": ["1G 0S 2B", "BINDRA GOLD", "1ST SOLO GOLD"], "vname": "BEIJING"},
+    {"small": "2012", "big": "LONDON", "sub": "UK", "value": 6, "value_text": "6", "icon": "flag:UK", "lines": ["0G 2S 4B", "SUSHIL, MARY", "SAINA, VIJAY"], "vname": "LONDON"},
+    {"small": "2024", "big": "PARIS", "sub": "FRANCE", "value": 6, "value_text": "6", "icon": "flag:FRA", "lines": ["0G 1S 5B", "MANU BHAKER 2", "NEERAJ SILVER"], "vname": "PARIS"},
+    {"small": "2020 (in 2021)", "big": "TOKYO", "sub": "JAPAN", "value": 7, "value_text": "7", "icon": "flag:JPN", "lines": ["1G 2S 4B", "NEERAJ GOLD", "BEST EVER!"], "vname": "TOKYO"}
+  ]
+}

@@ -423,6 +423,10 @@ def draw_flag(im, code, Z):
     elif c in ("GER", "DEU"): H([K, (221, 0, 0), (255, 206, 0)])
     elif c in ("FRA",): V([(0, 85, 164), Wt, (239, 65, 53)])
     elif c in ("ITA",): V([(0, 146, 70), Wt, (206, 43, 55)])
+    elif c in ("GRE", "GRC"):
+        for k in range(9): d.rectangle([0, fh * k / 9, fw, fh * (k + 1) / 9], fill=(13, 94, 175) if k % 2 == 0 else Wt)
+        d.rectangle([0, 0, fh * 5 / 9, fh * 5 / 9], fill=(13, 94, 175))
+        d.rectangle([fh * 2 / 9, 0, fh * 3 / 9, fh * 5 / 9], fill=Wt); d.rectangle([0, fh * 2 / 9, fh * 5 / 9, fh * 3 / 9], fill=Wt)
     elif c in ("RUS",): H([Wt, (0, 57, 166), (213, 43, 30)])
     elif c in ("IDN", "INA"): H([(206, 17, 38), Wt])
     elif c in ("BRA",):
