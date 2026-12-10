@@ -1,0 +1,28 @@
+{
+  "slug": "isro-vs-hollywood-budget",
+  "date": "2026-12-11",
+  "out": "videos/2026-12-11-stats-isro-vs-hollywood-budget.mp4",
+  "cover_out": "images/2026-12-11-stats-isro-vs-hollywood-budget-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "space",
+  "intro": ["ISRO vs FILMS", "SASTA KAUN?", "Real space missions vs space movies (US$ million)"],
+  "header": "ISRO vs HOLLYWOOD · BUDGET",
+  "outro": ["ISRO vs HOLLYWOOD", "Mission cost vs film budget"],
+  "question": "ISRO ka best mission kaunsa?",
+  "twist": ["THE TWIST:  Mars < Gravity!", "India reached Mars for less than one space movie"],
+  "sources": "Sources: ISRO/PIB, Lok Sabha, Reuters, Box Office Mojo · US$ at time of spend",
+  "value_caption": "US$ MILLION",
+  "count_fmt": "${:,.0f}M",
+  "pillar_icon": "star",
+  "cover": {"title": ["ISRO vs HOLLYWOOD", "SASTA KAUN?", "4 missions · 4 movies"], "hero": 1, "pill": "MARS < GRAVITY!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "ISRO 2023", "big": "ADITYA-L1", "sub": "SUN MISSION", "value": 46, "value_text": "$46M", "icon": "img:ph_space_sun_mission", "lines": ["₹378 CR (est.)", "EXCL. LAUNCH", "1ST SUN MISSION"], "vname": "ADITYA"},
+    {"small": "ISRO 2013", "big": "MANGALYAAN", "sub": "MARS MISSION", "value": 74, "value_text": "$74M", "icon": "img:ph_space_mars_orbiter", "lines": ["₹450 CRORE", "MARS ORBIT", "1ST ATTEMPT!"], "vname": "MARS"},
+    {"small": "ISRO 2023", "big": "CHANDRAYAAN-3", "sub": "MOON LANDING", "value": 75, "value_text": "$75M", "icon": "img:ph_space_moon_lander", "lines": ["₹615 CRORE", "SOUTH POLE", "1ST EVER!"], "vname": "CY-3"},
+    {"small": "Film 2013", "big": "GRAVITY", "sub": "HOLLYWOOD", "value": 100, "value_text": "$100M", "icon": "film", "lines": ["SPACE DRAMA", "BUDGET", "7 OSCARS"], "vname": "GRAVITY"},
+    {"small": "Film 2015", "big": "THE MARTIAN", "sub": "HOLLYWOOD", "value": 108, "value_text": "$108M", "icon": "film", "lines": ["MARS MOVIE", "BUDGET", "70-DAY SHOOT"], "vname": "MARTIAN"},
+    {"small": "ISRO 2019", "big": "CHANDRAYAAN-2", "sub": "MOON ORBITER", "value": 141, "value_text": "$141M", "icon": "img:ph_space_gslv_pad", "lines": ["₹978 CRORE", "INCL. LAUNCH", "ORBITER WORKS"], "vname": "CY-2"},
+    {"small": "Film 2014", "big": "INTERSTELLAR", "sub": "HOLLYWOOD", "value": 165, "value_text": "$165M", "icon": "film", "lines": ["SPACE EPIC", "BUDGET", "BLACK HOLE!"], "vname": "INTERSTEL"},
+    {"small": "Film 2019", "big": "ENDGAME", "sub": "HOLLYWOOD", "value": 356, "value_text": "$356M", "icon": "film", "lines": ["AVENGERS", "BUDGET (est.)", "≈ 5 MANGALYAAN"], "vname": "ENDGAME"}
+  ]
+}
