@@ -1,0 +1,179 @@
+{
+  "slug": "india-states-literacy",
+  "date": "2026-12-12",
+  "out": "videos/2026-12-12-stats-india-states-literacy.mp4",
+  "cover_out": "images/2026-12-12-stats-india-states-literacy-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "geo",
+  "intro": [
+    "PADHA LIKHA",
+    "KAUN SA STATE?",
+    "Literacy rate % · age 7+ · PLFS 2023-24"
+  ],
+  "header": "LITERACY · LOWEST vs HIGHEST",
+  "outro": [
+    "LITERACY RATE",
+    "Lowest 4 vs top 5 (states/UTs, %)"
+  ],
+  "question": "Aapke state ka number kya hai?",
+  "twist": [
+    "THE TWIST:  Last is ANDHRA, not Bihar!",
+    "Mizoram 98.2% · cities 88.9% vs villages 77.5%"
+  ],
+  "sources": "Sources: MoSPI PLFS 2023-24 (age 7+) via news reports · latest available",
+  "value_caption": "PERCENT LITERATE",
+  "count_fmt": "{:.1f}%",
+  "pillar_icon": "star",
+  "cover": {
+    "title": [
+      "PADHA LIKHA",
+      "INDIA",
+      "Lowest vs highest states"
+    ],
+    "hero": 9,
+    "pill": "NO. 1 = 98.2%!",
+    "question": "Guess No. 1?"
+  },
+  "items": [
+    {
+      "small": "Lowest",
+      "big": "ANDHRA",
+      "sub": "PRADESH",
+      "value": 72.6,
+      "value_text": "72.6%",
+      "icon": "img:ph_andhrapradesh",
+      "lines": [
+        "LAST PLACE!",
+        "NOT BIHAR",
+        "PLFS 2023-24"
+      ],
+      "vname": "ANDHRA"
+    },
+    {
+      "small": "2nd lowest",
+      "big": "BIHAR",
+      "sub": "EAST INDIA",
+      "value": 74.3,
+      "value_text": "74.3%",
+      "icon": "img:ph_bihar",
+      "lines": [
+        "MEN 82.3%",
+        "WOMEN 66.1%",
+        "BIG GAP"
+      ],
+      "vname": "BIHAR"
+    },
+    {
+      "small": "3rd lowest",
+      "big": "MADHYA",
+      "sub": "PRADESH",
+      "value": 75.2,
+      "value_text": "75.2%",
+      "icon": "img:ph_madhyapradesh",
+      "lines": [
+        "HEART OF",
+        "INDIA",
+        "PLFS 2023-24"
+      ],
+      "vname": "MP"
+    },
+    {
+      "small": "4th lowest",
+      "big": "RAJASTHAN",
+      "sub": "DESERT STATE",
+      "value": 75.8,
+      "value_text": "75.8%",
+      "icon": "img:ph_rajasthan",
+      "lines": [
+        "LARGEST STATE",
+        "BY AREA",
+        "PLFS 2023-24"
+      ],
+      "vname": "RAJASTHAN"
+    },
+    {
+      "small": "All India",
+      "big": "INDIA",
+      "sub": "NATIONAL AVG",
+      "value": 80.9,
+      "value_text": "80.9%",
+      "icon": "flag:IND",
+      "lines": [
+        "AGE 7+",
+        "CITY 88.9%",
+        "VILLAGE 77.5%"
+      ],
+      "vname": "INDIA"
+    },
+    {
+      "small": "No. 5",
+      "big": "GOA",
+      "sub": "WEST COAST",
+      "value": 93.6,
+      "value_text": "93.6%",
+      "icon": "img:ph_goa",
+      "lines": [
+        "BEACH STATE",
+        "TOP 5",
+        "PLFS 2023-24"
+      ],
+      "vname": "GOA"
+    },
+    {
+      "small": "No. 4",
+      "big": "TRIPURA",
+      "sub": "NORTH-EAST",
+      "value": 93.7,
+      "value_text": "93.7%",
+      "icon": "glyph:TR",
+      "lines": [
+        "NORTH-EAST",
+        "STAR",
+        "PLFS 2023-24"
+      ],
+      "vname": "TRIPURA"
+    },
+    {
+      "small": "No. 3",
+      "big": "KERALA",
+      "sub": "GOD'S COUNTRY",
+      "value": 95.3,
+      "value_text": "95.3%",
+      "icon": "img:ph_kerala",
+      "lines": [
+        "OLD CHAMPION",
+        "NO. 1 IN 2011",
+        "NOW NO. 3"
+      ],
+      "vname": "KERALA"
+    },
+    {
+      "small": "No. 2",
+      "big": "ISLANDS",
+      "sub": "LAKSHADWEEP UT",
+      "value": 97.3,
+      "value_text": "97.3%",
+      "icon": "glyph:LD",
+      "lines": [
+        "UNION",
+        "TERRITORY",
+        "36 ISLANDS"
+      ],
+      "vname": "LKSHDWP"
+    },
+    {
+      "small": "No. 1",
+      "big": "MIZORAM",
+      "sub": "NORTH-EAST",
+      "value": 98.2,
+      "value_text": "98.2%",
+      "icon": "img:ph_mizoram",
+      "lines": [
+        "INDIA'S NO. 1",
+        "ALMOST 100%",
+        "PLFS 2023-24"
+      ],
+      "vname": "MIZORAM"
+    }
+  ]
+}
