@@ -1,0 +1,26 @@
+{
+  "slug": "world-cup-wins-by-country",
+  "date": "2026-12-13",
+  "out": "videos/2026-12-13-stats-world-cup-wins-by-country.mp4",
+  "cover_out": "images/2026-12-13-stats-world-cup-wins-by-country-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "cricket",
+  "intro": ["WORLD CUP KING", "KISKE PAAS KITNE?", "Men's ODI + T20 World Cup titles"],
+  "header": "WORLD CUP TITLES · ODI + T20",
+  "outro": ["WORLD CUP KING", "Every men's champion, 1975-2026"],
+  "question": "Next World Cup kaun jeetega?",
+  "twist": ["THE TWIST:  Australia WOMEN have 14 titles", "7 ODI + 7 T20 · double the men's best!"],
+  "sources": "Sources: ICC, Wikipedia, Al Jazeera · men's ODI WC 1975-2023 + T20 WC 2007-2026",
+  "value_caption": "WORLD CUPS",
+  "count_fmt": "{:.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["WORLD CUP KING", "TITLES BY COUNTRY", "ODI + T20 · 1975-2026"], "hero": 5, "pill": "INDIA 3 T20 TITLES!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "Cornered tigers", "big": "PAKISTAN", "sub": "1 ODI + 1 T20", "value": 2, "value_text": "2", "icon": "flag:PAK", "lines": ["ODI  1992", "T20  2009", "2 TITLES"], "vname": "PAKISTAN"},
+    {"small": "Island champs", "big": "SRI LANKA", "sub": "1 ODI + 1 T20", "value": 2, "value_text": "2", "icon": "flag:SL", "lines": ["ODI  1996", "T20  2014", "2 TITLES"], "vname": "SRI LANKA"},
+    {"small": "Home of cricket", "big": "ENGLAND", "sub": "1 ODI + 2 T20", "value": 3, "value_text": "3", "icon": "flag:ENG", "lines": ["ODI  2019", "T20  2010, 2022", "3 TITLES"], "vname": "ENGLAND"},
+    {"small": "First champions", "big": "WEST INDIES", "sub": "2 ODI + 2 T20", "value": 4, "value_text": "4", "icon": "flag:WI", "lines": ["ODI  1975, 1979", "T20  2012, 2016", "4 TITLES"], "vname": "W. INDIES"},
+    {"small": "Men in Blue", "big": "INDIA", "sub": "2 ODI + 3 T20", "value": 5, "value_text": "5", "icon": "flag:IND", "lines": ["ODI  1983, 2011", "T20  2007, 24, 26", "T20 RECORD 3!"], "vname": "INDIA"},
+    {"small": "Trophy machine", "big": "AUSTRALIA", "sub": "6 ODI + 1 T20", "value": 7, "value_text": "7", "icon": "flag:AUS", "lines": ["6 ODI WORLD CUPS", "T20  2021", "NO. 1 OVERALL"], "vname": "AUSTRALIA"}
+  ]
+}
