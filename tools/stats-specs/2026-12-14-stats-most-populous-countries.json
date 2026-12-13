@@ -1,0 +1,30 @@
+{
+  "slug": "most-populous-countries",
+  "date": "2026-12-14",
+  "out": "videos/2026-12-14-stats-most-populous-countries.mp4",
+  "cover_out": "images/2026-12-14-stats-most-populous-countries-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "world",
+  "intro": ["TOP 10 DESH", "SABSE ZYADA LOG?", "Population 2026, crore people (UN est.)"],
+  "header": "MOST POPULOUS · TOP 10",
+  "outro": ["TOP 10 BY PEOPLE", "Population 2026 (UN est.)"],
+  "question": "India ka rank expect kiya tha?",
+  "twist": ["THE TWIST:  Every 6th human is Indian!", "India > USA+Indonesia+Pak+Nigeria+Brazil combined"],
+  "sources": "Sources: UN World Population Prospects 2024 (2026 est.) via Worldometer, CountryStats",
+  "value_caption": "CRORE PEOPLE",
+  "count_fmt": "{:.1f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["TOP 10 DESH", "SABSE ZYADA LOG", "Population 2026 · crore"], "hero": 9, "pill": "INDIA 147.7 CRORE!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "No. 10", "big": "ETHIOPIA", "sub": "AFRICA", "value": 13.9, "value_text": "13.9", "icon": "flag:ETH", "lines": ["13.89 CRORE", "AFRICA'S NO. 2", "2026 EST."], "vname": "ETHIOPIA"},
+    {"small": "No. 9", "big": "RUSSIA", "sub": "BIGGEST BY AREA", "value": 14.3, "value_text": "14.3", "icon": "flag:RUS", "lines": ["14.34 CRORE", "SHRINKING", "2026 EST."], "vname": "RUSSIA"},
+    {"small": "No. 8", "big": "BANGLADESH", "sub": "PADOSI", "value": 17.8, "value_text": "17.8", "icon": "flag:BAN", "lines": ["17.78 CRORE", "SUPER DENSE", "2026 EST."], "vname": "B'DESH"},
+    {"small": "No. 7", "big": "BRAZIL", "sub": "SOUTH AMERICA", "value": 21.4, "value_text": "21.4", "icon": "flag:BRA", "lines": ["21.36 CRORE", "S. AMERICA NO.1", "2026 EST."], "vname": "BRAZIL"},
+    {"small": "No. 6", "big": "NIGERIA", "sub": "AFRICA'S NO. 1", "value": 24.2, "value_text": "24.2", "icon": "flag:NGA", "lines": ["24.24 CRORE", "FAST GROWING", "2026 EST."], "vname": "NIGERIA"},
+    {"small": "No. 5", "big": "PAKISTAN", "sub": "PADOSI", "value": 25.9, "value_text": "25.9", "icon": "flag:PAK", "lines": ["25.93 CRORE", "FAST GROWING", "2026 EST."], "vname": "PAKISTAN"},
+    {"small": "No. 4", "big": "INDONESIA", "sub": "17,000+ ISLANDS", "value": 28.8, "value_text": "28.8", "icon": "flag:IDN", "lines": ["28.79 CRORE", "ISLAND NATION", "2026 EST."], "vname": "INDONESIA"},
+    {"small": "No. 3", "big": "USA", "sub": "AMERICA", "value": 34.9, "value_text": "34.9", "icon": "flag:USA", "lines": ["34.90 CRORE", "NO. 3 FOR LONG", "2026 EST."], "vname": "USA"},
+    {"small": "No. 2", "big": "CHINA", "sub": "NOW SHRINKING", "value": 141.3, "value_text": "141.3", "icon": "flag:CHN", "lines": ["141.29 CRORE", "NO.1 TILL 2023", "2026 EST."], "vname": "CHINA"},
+    {"small": "No. 1", "big": "INDIA", "sub": "HUM HAIN NO. 1", "value": 147.7, "value_text": "147.7", "icon": "flag:IND", "lines": ["147.66 CRORE", "17.8% OF WORLD", "2026 EST."], "vname": "INDIA"}
+  ]
+}

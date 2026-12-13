@@ -455,6 +455,9 @@ def draw_flag(im, code, Z):
             a_ = k * math.pi / 8; d.line([(cx, cy), (cx + r * 1.7 * math.cos(a_), cy + r * 1.7 * math.sin(a_))], fill=(246, 180, 14), width=max(1, int(fh / 60)))
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(246, 180, 14), outline=(133, 52, 13), width=1)
     elif c in ("NGA", "NGR"): V([(0, 135, 81), Wt, (0, 135, 81)])
+    elif c in ("ETH",):
+        H([(7, 137, 48), (252, 221, 9), (218, 18, 26)]); r = fh * 0.22
+        d.ellipse([fw / 2 - r, fh / 2 - r, fw / 2 + r, fh / 2 + r], fill=(15, 71, 175)); _star(d, fw / 2, fh / 2, r * 0.7, (252, 221, 9))
     elif c in ("NOR",):
         f.paste((186, 12, 47), [0, 0, fw, fh]); cx = fw * 0.36
         d.rectangle([cx - fh * 0.12, 0, cx + fh * 0.12, fh], fill=Wt); d.rectangle([0, fh / 2 - fh * 0.12, fw, fh / 2 + fh * 0.12], fill=Wt)
