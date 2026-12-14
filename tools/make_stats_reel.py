@@ -517,6 +517,12 @@ def item_art(slug, Z):
     elif slug == "train":
         d.rounded_rectangle(B(20, 30, 80, 72), 8 * u, fill=(60, 100, 180)); d.rectangle(B(28, 38, 72, 52), fill=(200, 230, 255))
         for x in (34, 66): d.ellipse(B(x - 7, 66, x + 7, 80), fill=(40, 40, 40))
+    elif slug == "bridge":  # long river bridge: water, deck on piers, one cable-stayed pylon
+        d.rectangle(B(10, 66, 90, 84), fill=(70, 140, 200)); d.line(B(16, 74, 34, 74), fill=(190, 225, 250), width=max(1, int(2 * u))); d.line(B(56, 78, 80, 78), fill=(190, 225, 250), width=max(1, int(2 * u)))
+        for x in (20, 36, 64, 80): d.rectangle(B(x - 2, 56, x + 2, 70), fill=(110, 100, 95))
+        d.rectangle(B(48, 22, 52, 70), fill=(120, 110, 105))
+        for x in (14, 26, 38, 62, 74, 86): d.line([(50 * u, 26 * u), (x * u, 53 * u)], fill=(200, 160, 80), width=max(1, int(1.5 * u)))
+        d.rectangle(B(10, 52, 90, 58), fill=(90, 80, 75)); d.line(B(10, 52, 90, 52), fill=(245, 200, 90), width=max(1, int(2 * u)))
     elif slug == "plane":
         d.polygon([(14 * u, 50 * u), (86 * u, 44 * u), (90 * u, 50 * u), (86 * u, 56 * u)], fill=(220, 225, 235))
         d.polygon([(48 * u, 50 * u), (36 * u, 20 * u), (44 * u, 20 * u), (62 * u, 50 * u)], fill=(180, 190, 210)); d.polygon([(48 * u, 50 * u), (36 * u, 80 * u), (44 * u, 80 * u), (62 * u, 50 * u)], fill=(180, 190, 210))

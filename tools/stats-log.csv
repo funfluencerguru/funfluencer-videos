@@ -34,3 +34,4 @@ date,category,topic,items,music,slug
 2026-12-12,india-states,Indian states by literacy rate - lowest 4 vs top 5 + India avg (% age 7+; MoSPI PLFS 2023-24 via news reports; latest available),10,geo,india-states-literacy
 2026-12-13,cricket,Cricket World Cup titles by country - men's ODI + T20 (ODI WC 1975-2023 + T20 WC 2007-2026; India won T20 WC 2026; ICC/Wikipedia/Al Jazeera),6,cricket,world-cup-wins-by-country
 2026-12-14,world-vs-india,Top 10 most populous countries 2026 (crore people; UN WPP 2024 2026 est. via Worldometer/CountryStats/chinacensus),10,world,most-populous-countries
+2026-12-15,india-geo,Top 10 longest bridges in India (km; over water; Kacchi Dargah-Bidupur opened Nov 2026; Vikramshila Setu excluded after May 2026 partial collapse; Wikipedia/Vajiram/Outlook Traveller/Indian Infrastructure),10,geo,longest-bridges-india

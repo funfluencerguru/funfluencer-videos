@@ -1,0 +1,30 @@
+{
+  "slug": "longest-bridges-india",
+  "date": "2026-12-15",
+  "out": "videos/2026-12-15-stats-longest-bridges-india.mp4",
+  "cover_out": "images/2026-12-15-stats-longest-bridges-india-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "geo",
+  "intro": ["TOP 10 BRIDGES", "SABSE LAMBA KAUN?", "Longest bridges over water, length in km"],
+  "header": "LONGEST BRIDGES · TOP 10",
+  "outro": ["TOP 10 BY LENGTH", "Bridges over water, km"],
+  "question": "Aapne kaunsa bridge cross kiya hai?",
+  "twist": ["THE TWIST:  4 of 10 cross the Ganga!", "Atal Setu > No. 2 + No. 3 combined (21.8 km)"],
+  "sources": "Sources: Wikipedia bridge lists, Vajiram & Ravi, Outlook Traveller, Indian Infrastructure (Dec 2026)",
+  "value_caption": "KM LONG",
+  "count_fmt": "{:.2f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["TOP 10 BRIDGES", "INDIA KE SABSE LAMBE", "Length in km"], "hero": 9, "pill": "NO. 1 IS 21.8 KM!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "No. 10", "big": "ARRAH-CHHAPRA", "sub": "BIHAR · GANGA", "value": 4.35, "value_text": "4.35", "icon": "bridge", "lines": ["4.35 KM", "OPENED 2017", "GANGA"], "vname": "ARRAH"},
+    {"small": "No. 9", "big": "DIGHA-SONPUR", "sub": "BIHAR · GANGA", "value": 4.56, "value_text": "4.56", "icon": "bridge", "lines": ["4.56 KM", "RAIL + ROAD", "GANGA"], "vname": "DIGHA"},
+    {"small": "No. 8", "big": "VEMBANAD", "sub": "KERALA · RAIL", "value": 4.62, "value_text": "4.62", "icon": "img:ph_bridge_vembanad", "lines": ["4.62 KM", "RAIL BRIDGE", "KOCHI"], "vname": "VEMBANAD"},
+    {"small": "No. 7", "big": "BOGIBEEL", "sub": "ASSAM", "value": 4.94, "value_text": "4.94", "icon": "img:ph_bridge_bogibeel", "lines": ["4.94 KM", "RAIL + ROAD", "BRAHMAPUTRA"], "vname": "BOGIBEEL"},
+    {"small": "No. 6", "big": "BANDRA-WORLI", "sub": "MUMBAI · SEA", "value": 5.6, "value_text": "5.60", "icon": "img:ph_bridge_bandra_worli", "lines": ["5.60 KM", "SEA LINK", "OPENED 2009"], "vname": "B-WORLI"},
+    {"small": "No. 5", "big": "GANDHI SETU", "sub": "PATNA · GANGA", "value": 5.75, "value_text": "5.75", "icon": "bridge", "lines": ["5.75 KM", "OPENED 1982", "GANGA"], "vname": "MG SETU"},
+    {"small": "No. 4", "big": "DIBANG", "sub": "ARUNACHAL", "value": 6.2, "value_text": "6.20", "icon": "img:ph_bridge_dibang", "lines": ["6.20 KM", "DIBANG RIVER", "NORTH-EAST"], "vname": "DIBANG"},
+    {"small": "No. 3", "big": "BHUPEN SETU", "sub": "ASSAM", "value": 9.15, "value_text": "9.15", "icon": "img:ph_bridge_bhupen_hazarika", "lines": ["9.15 KM", "DHOLA-SADIYA", "OPENED 2017"], "vname": "BHUPEN"},
+    {"small": "No. 2", "big": "KACCHI DARGAH", "sub": "BIHAR · NEW!", "value": 9.76, "value_text": "9.76", "icon": "bridge", "lines": ["9.76 KM", "6-LANE", "OPENED 2026"], "vname": "K-DARGAH"},
+    {"small": "No. 1", "big": "ATAL SETU", "sub": "MUMBAI · SEA", "value": 21.8, "value_text": "21.8", "icon": "img:ph_bridge_atal_setu", "lines": ["21.8 KM", "SEA BRIDGE", "OPENED 2024"], "vname": "ATAL SETU"}
+  ]
+}
