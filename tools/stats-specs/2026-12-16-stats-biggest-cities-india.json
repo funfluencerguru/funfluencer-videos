@@ -1,0 +1,30 @@
+{
+  "slug": "biggest-cities-india",
+  "date": "2026-12-16",
+  "out": "videos/2026-12-16-stats-biggest-cities-india.mp4",
+  "cover_out": "images/2026-12-16-stats-biggest-cities-india-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "city",
+  "intro": ["TOP 10 CITIES", "SABSE BADA SHEHAR?", "City population, Census 2011 (latest census), lakh"],
+  "header": "BIGGEST CITIES · TOP 10",
+  "outro": ["TOP 10 BY POPULATION", "City limits, Census 2011, lakh people"],
+  "question": "Aapka shehar list mein hai?",
+  "twist": ["Kolkata vs Surat: gap sirf 29,000!", "Census 2027 count next year: ranking badlegi?"],
+  "sources": "Source: Census of India 2011 city data (census2011.co.in, citypopulation.de, Wikipedia)",
+  "value_caption": "LAKH PEOPLE",
+  "count_fmt": "{:.1f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["TOP 10 CITIES", "INDIA KE SABSE BADE", "Population in lakh"], "hero": 9, "pill": "NO. 1: 124 LAKH!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "No. 10", "big": "JAIPUR", "sub": "RAJASTHAN", "value": 30.5, "value_text": "30.5", "icon": "img:ph_city_jaipur", "lines": ["30.5 LAKH", "PINK CITY", "CENSUS 2011"], "vname": "JAIPUR"},
+    {"small": "No. 9", "big": "PUNE", "sub": "MAHARASHTRA", "value": 31.2, "value_text": "31.2", "icon": "img:ph_city_pune", "lines": ["31.2 LAKH", "OXFORD OF EAST", "CENSUS 2011"], "vname": "PUNE"},
+    {"small": "No. 8", "big": "SURAT", "sub": "GUJARAT", "value": 44.7, "value_text": "44.7", "icon": "building", "lines": ["44.7 LAKH", "DIAMOND CITY", "CENSUS 2011"], "vname": "SURAT"},
+    {"small": "No. 7", "big": "KOLKATA", "sub": "WEST BENGAL", "value": 45.0, "value_text": "45.0", "icon": "img:ph_city_kolkata", "lines": ["45.0 LAKH", "CITY OF JOY", "CENSUS 2011"], "vname": "KOLKATA"},
+    {"small": "No. 6", "big": "CHENNAI", "sub": "TAMIL NADU", "value": 46.5, "value_text": "46.5", "icon": "img:ph_tamilnadu", "lines": ["46.5 LAKH", "MARINA BEACH", "CENSUS 2011"], "vname": "CHENNAI"},
+    {"small": "No. 5", "big": "AHMEDABAD", "sub": "GUJARAT", "value": 55.8, "value_text": "55.8", "icon": "img:ph_city_ahmedabad", "lines": ["55.8 LAKH", "SABARMATI", "CENSUS 2011"], "vname": "AHMEDABAD"},
+    {"small": "No. 4", "big": "HYDERABAD", "sub": "TELANGANA", "value": 67.3, "value_text": "67.3", "icon": "img:ph_city_hyderabad", "lines": ["67.3 LAKH", "CHARMINAR", "CENSUS 2011"], "vname": "HYDERABAD"},
+    {"small": "No. 3", "big": "BENGALURU", "sub": "KARNATAKA", "value": 84.4, "value_text": "84.4", "icon": "img:ph_city_bengaluru", "lines": ["84.4 LAKH", "SILICON VALLEY", "CENSUS 2011"], "vname": "BENGALURU"},
+    {"small": "No. 2", "big": "DELHI", "sub": "NATIONAL CAPITAL", "value": 110.3, "value_text": "110.3", "icon": "img:ph_city_delhi", "lines": ["110.3 LAKH", "1.1 CRORE", "CAPITAL CITY"], "vname": "DELHI"},
+    {"small": "No. 1", "big": "MUMBAI", "sub": "MAHARASHTRA", "value": 124.4, "value_text": "124.4", "icon": "img:ph_city_mumbai", "lines": ["124.4 LAKH", "1.24 CRORE", "DREAM CITY"], "vname": "MUMBAI"}
+  ]
+}
