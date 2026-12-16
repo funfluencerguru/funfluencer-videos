@@ -1,0 +1,165 @@
+{
+  "slug": "internet-speed-by-country",
+  "date": "2026-12-17",
+  "out": "videos/2026-12-17-stats-internet-speed-by-country.mp4",
+  "cover_out": "images/2026-12-17-stats-internet-speed-by-country-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "tech",
+  "intro": [
+    "MOBILE NET",
+    "KISKA NET FAST?",
+    "Median mobile download speed, Mbps (Ookla, Sep 2026)"
+  ],
+  "header": "MOBILE SPEED · INDIA VS WORLD",
+  "outro": [
+    "MOBILE INTERNET SPEED",
+    "Median download, Mbps, Sep 2026"
+  ],
+  "question": "Aapka net kitna fast hai?",
+  "twist": [
+    "UAE ka net India se 5x fast!",
+    "Japan No. 71 par, India No. 34 (100 countries)"
+  ],
+  "sources": "Source: Ookla Speedtest Global Index, Sep 2026 (via Visual Capitalist)",
+  "value_caption": "MBPS",
+  "count_fmt": "{:.0f}",
+  "pillar_icon": "star",
+  "cover": {
+    "title": [
+      "MOBILE NET SPEED",
+      "INDIA VS WORLD",
+      "Median download, Mbps"
+    ],
+    "hero": 1,
+    "pill": "UAE: 681 MBPS!",
+    "question": "Guess No. 1?"
+  },
+  "items": [
+    {
+      "small": "Slowest here",
+      "big": "JAPAN",
+      "sub": "TECH NATION",
+      "value": 67.6,
+      "value_text": "68",
+      "icon": "flag:JPN",
+      "lines": [
+        "67.6 MBPS",
+        "SURPRISE SLOW",
+        "WORLD NO. 71"
+      ],
+      "vname": "JAPAN"
+    },
+    {
+      "small": "Our country",
+      "big": "INDIA",
+      "sub": "HUMARA DESH",
+      "value": 126.9,
+      "value_text": "127",
+      "icon": "flag:IND",
+      "lines": [
+        "126.9 MBPS",
+        "5G POWER",
+        "WORLD NO. 34"
+      ],
+      "vname": "INDIA"
+    },
+    {
+      "small": "Neighbour",
+      "big": "CHINA",
+      "sub": "NEIGHBOUR",
+      "value": 170.1,
+      "value_text": "170",
+      "icon": "flag:CHN",
+      "lines": [
+        "170.1 MBPS",
+        "1.3X INDIA",
+        "SEP 2026"
+      ],
+      "vname": "CHINA"
+    },
+    {
+      "small": "America",
+      "big": "USA",
+      "sub": "AMERICA",
+      "value": 190.6,
+      "value_text": "191",
+      "icon": "flag:USA",
+      "lines": [
+        "190.6 MBPS",
+        "1.5X INDIA",
+        "WORLD NO. 11"
+      ],
+      "vname": "USA"
+    },
+    {
+      "small": "Gulf",
+      "big": "SAUDI",
+      "sub": "ARABIA",
+      "value": 222.3,
+      "value_text": "222",
+      "icon": "flag:SAU",
+      "lines": [
+        "222.3 MBPS",
+        "1.8X INDIA",
+        "TOP 10"
+      ],
+      "vname": "SAUDI"
+    },
+    {
+      "small": "East Asia",
+      "big": "S. KOREA",
+      "sub": "K-POP LAND",
+      "value": 244.2,
+      "value_text": "244",
+      "icon": "flag:KOR",
+      "lines": [
+        "244.2 MBPS",
+        "1.9X INDIA",
+        "TOP 10"
+      ],
+      "vname": "KOREA"
+    },
+    {
+      "small": "Gulf",
+      "big": "KUWAIT",
+      "sub": "MIDDLE EAST",
+      "value": 410.8,
+      "value_text": "411",
+      "icon": "glyph:KW",
+      "lines": [
+        "410.8 MBPS",
+        "3.2X INDIA",
+        "WORLD NO. 3"
+      ],
+      "vname": "KUWAIT"
+    },
+    {
+      "small": "Gulf",
+      "big": "QATAR",
+      "sub": "MIDDLE EAST",
+      "value": 526.4,
+      "value_text": "526",
+      "icon": "glyph:QA",
+      "lines": [
+        "526.4 MBPS",
+        "4.1X INDIA",
+        "WORLD NO. 2"
+      ],
+      "vname": "QATAR"
+    },
+    {
+      "small": "Fastest",
+      "big": "UAE",
+      "sub": "DUBAI WALA NET",
+      "value": 681.1,
+      "value_text": "681",
+      "icon": "flag:UAE",
+      "lines": [
+        "681.1 MBPS",
+        "5.4X INDIA",
+        "WORLD NO. 1"
+      ],
+      "vname": "UAE"
+    }
+  ]
+}
