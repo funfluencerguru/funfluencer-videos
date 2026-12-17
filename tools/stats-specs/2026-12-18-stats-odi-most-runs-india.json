@@ -1,0 +1,30 @@
+{
+  "slug": "odi-most-runs-india",
+  "date": "2026-12-18",
+  "out": "videos/2026-12-18-stats-odi-most-runs-india.mp4",
+  "cover_out": "images/2026-12-18-stats-odi-most-runs-india-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "cricket",
+  "intro": ["ODI RUNS", "INDIA KE TOP 10", "Most ODI runs for India, all-time (Dec 2026)"],
+  "header": "TOP 10 · ODI RUNS FOR INDIA",
+  "outro": ["MOST ODI RUNS FOR INDIA", "All-time top 10, Dec 2026"],
+  "question": "Sachin ka record kaun todega?",
+  "twist": ["Kohli: 3,000+ runs away from Sachin!", "Kohli & Rohit still playing · Kohli fastest to 15,000"],
+  "sources": "Sources: ESPNcricinfo · CricketArchive · ICC (runs for India; Kohli & Rohit as of Dec 2026)",
+  "value_caption": "ODI RUNS",
+  "count_fmt": "{:,.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["MOST ODI RUNS", "INDIA KE TOP 10", "All-time, Dec 2026"], "hero": 9, "pill": "SACHIN: 18,426 RUNS!", "question": "Guess No. 2?"},
+  "items": [
+    {"small": "Gabbar", "big": "DHAWAN", "sub": "SHIKHAR", "value": 6793, "value_text": "6,793", "icon": "flag:IND", "lines": ["6,793 RUNS", "167 ODIS", "17 HUNDREDS"], "vname": "DHAWAN"},
+    {"small": "Nawab of Najafgarh", "big": "SEHWAG", "sub": "VIRENDER", "value": 7995, "value_text": "7,995", "icon": "flag:IND", "lines": ["7,995 RUNS", "241 ODIS", "219 TOP SCORE"], "vname": "SEHWAG"},
+    {"small": "Sixer king", "big": "YUVRAJ", "sub": "YUVRAJ SINGH", "value": 8609, "value_text": "8,609", "icon": "flag:IND", "lines": ["8,609 RUNS", "301 ODIS", "2011 WC HERO"], "vname": "YUVRAJ"},
+    {"small": "Wristy magic", "big": "AZHARUDDIN", "sub": "MOHAMMAD", "value": 9378, "value_text": "9,378", "icon": "flag:IND", "lines": ["9,378 RUNS", "334 ODIS", "1985-2000"], "vname": "AZHAR"},
+    {"small": "Captain Cool", "big": "DHONI", "sub": "MS DHONI", "value": 10599, "value_text": "10,599", "icon": "flag:IND", "lines": ["10,599 RUNS", "FOR INDIA", "BEST FINISHER"], "vname": "DHONI"},
+    {"small": "The Wall", "big": "DRAVID", "sub": "RAHUL", "value": 10768, "value_text": "10,768", "icon": "flag:IND", "lines": ["10,768 RUNS", "FOR INDIA", "MR DEPENDABLE"], "vname": "DRAVID"},
+    {"small": "Dada", "big": "GANGULY", "sub": "SOURAV", "value": 11221, "value_text": "11,221", "icon": "flag:IND", "lines": ["11,221 RUNS", "FOR INDIA", "OFFSIDE GOD"], "vname": "GANGULY"},
+    {"small": "Hitman", "big": "ROHIT", "sub": "ROHIT SHARMA", "value": 12000, "value_text": "12,000+", "icon": "flag:IND", "lines": ["12,000+ RUNS", "STILL PLAYING", "3 ODI 200s"], "vname": "ROHIT"},
+    {"small": "King", "big": "KOHLI", "sub": "VIRAT", "value": 15000, "value_text": "15,000+", "icon": "flag:IND", "lines": ["15,000+ RUNS", "STILL PLAYING", "FASTEST 15K"], "vname": "KOHLI"},
+    {"small": "God of cricket", "big": "SACHIN", "sub": "TENDULKAR", "value": 18426, "value_text": "18,426", "icon": "flag:IND", "lines": ["18,426 RUNS", "463 ODIS", "WORLD NO. 1"], "vname": "SACHIN"}
+  ]
+}
