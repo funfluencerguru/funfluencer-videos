@@ -6,7 +6,8 @@ spec.json: {"sub": "blue hinglish line",
             "rows": ["{a} + {a} = 10", ...],      # {name} -> inline icon
             "last": "{b} + {a} × {c} = ?",    # last row, after dashed line
             "icons": {"a": "<svg ...>...</svg>"}, # optional inline SVGs (viewBox 0 0 100 100)
-            "figure": "<svg ...>", "figure_h": 470}  # optional big picture (count-the-shapes etc.) above rows; rows may be []
+            "figure": "<svg ...>", "figure_h": 470,  # optional big picture (count-the-shapes etc.) above rows; rows may be []
+            "row_size": 70, "row_h": 112}       # optional: smaller font/row height for wordy rows (logic riddles)
 Logo: assets/logo.png embedded as base64. Static page; only the countdown number
 changes (15..0, one second each). Audio: tick per second + 3-note chime at 0.
 Run with a python that has numpy + playwright (CHROMIUM_PATH overrides browser).
@@ -63,6 +64,8 @@ box-shadow:8px 8px 0 #111;display:flex;align-items:center;justify-content:center
 .cta span{{background:#fff;border:6px solid #111;border-radius:60px;padding:8px 36px;box-shadow:7px 7px 0 #111}}
 .ai{{position:absolute;left:120px;bottom:40px;font-size:30px;font-weight:700;color:#777}}
 .logo{{position:absolute;right:30px;bottom:130px;width:209px;height:209px}}
+.row{{font-size:{spec.get('row_size', 70)}px;height:{spec.get('row_h', 112)}px}}
+.row .ic{{width:{min(92, spec.get('row_h', 112) - 14)}px;height:{min(92, spec.get('row_h', 112) - 14)}px}}
 </style></head><body><div class="margin"></div>
 <div class="head"><span>Solve karo! \U0001F9E0</span></div>
 <div class="sub">{spec['sub']}</div>
