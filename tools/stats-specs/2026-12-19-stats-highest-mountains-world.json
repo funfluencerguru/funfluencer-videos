@@ -1,0 +1,30 @@
+{
+  "slug": "highest-mountains-world",
+  "date": "2026-12-19",
+  "out": "videos/2026-12-19-stats-highest-mountains-world.mp4",
+  "cover_out": "images/2026-12-19-stats-highest-mountains-world-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "geo",
+  "pillar_icon": "star",
+  "intro": ["TOP 10 PEAKS", "DUNIYA KE SABSE UNCHE", "Height in metres · pillar = height above 8,000 m"],
+  "header": "TOP 10 HIGHEST MOUNTAINS",
+  "outro": ["TOP 10 HIGHEST", "Mountains of the world"],
+  "question": "Which peak would you climb?",
+  "twist": ["THE TWIST:  8 of the 10 touch NEPAL", "No. 3 Kangchenjunga is India's highest peak (Sikkim)"],
+  "sources": "Sources: Wikipedia list of highest mountains · WorldAtlas · Live Science · Everest = 2020 survey",
+  "value_caption": "METRES HIGH",
+  "count_fmt": "8,{:03.0f}",
+  "cover": {"title": ["TOP 10", "HIGHEST PEAKS", "of the world · metres"], "hero": 9, "pill": "ALL ABOVE 8,000 M!", "question": "Guess No. 2?"},
+  "items": [
+    {"small": "No. 10", "big": "ANNAPURNA I", "sub": "NEPAL", "value": 91, "value_text": "8,091", "icon": "flag:NEP", "lines": ["8,091 m", "FIRST 8000er", "CLIMBED 1950"], "vname": "ANNAPURNA"},
+    {"small": "No. 9", "big": "NANGA PARBAT", "sub": "PAKISTAN", "value": 126, "value_text": "8,126", "icon": "flag:PAK", "lines": ["8,126 m", "WESTERN END", "OF HIMALAYA"], "vname": "NANGA P."},
+    {"small": "No. 8", "big": "MANASLU", "sub": "NEPAL", "value": 163, "value_text": "8,163", "icon": "flag:NEP", "lines": ["8,163 m", "'MOUNTAIN OF", "THE SPIRIT'"], "vname": "MANASLU"},
+    {"small": "No. 7", "big": "DHAULAGIRI I", "sub": "NEPAL", "value": 167, "value_text": "8,167", "icon": "flag:NEP", "lines": ["8,167 m", "'WHITE", "MOUNTAIN'"], "vname": "DHAULAGRI"},
+    {"small": "No. 6", "big": "CHO OYU", "sub": "NEPAL · CHINA", "value": 188, "value_text": "8,188", "icon": "flag:NEP", "lines": ["8,188 m", "EASIEST", "8000er CLIMB"], "vname": "CHO OYU"},
+    {"small": "No. 5", "big": "MAKALU", "sub": "NEPAL · CHINA", "value": 485, "value_text": "8,485", "icon": "flag:NEP", "lines": ["8,485 m", "PYRAMID", "SHAPE PEAK"], "vname": "MAKALU"},
+    {"small": "No. 4", "big": "LHOTSE", "sub": "NEPAL · CHINA", "value": 516, "value_text": "8,516", "icon": "flag:NEP", "lines": ["8,516 m", "EVEREST'S", "NEIGHBOUR"], "vname": "LHOTSE"},
+    {"small": "No. 3", "big": "KANCHENJUNGA", "sub": "INDIA · NEPAL", "value": 586, "value_text": "8,586", "icon": "img:ph_mountain_kangchenjunga", "lines": ["8,586 m", "INDIA'S", "HIGHEST PEAK"], "vname": "KANCHENJ."},
+    {"small": "No. 2", "big": "K2", "sub": "KARAKORAM", "value": 611, "value_text": "8,611", "icon": "img:ph_mountain_k2", "lines": ["8,611 m", "'SAVAGE", "MOUNTAIN'"], "vname": "K2"},
+    {"small": "No. 1", "big": "EVEREST", "sub": "NEPAL · CHINA", "value": 849, "value_text": "8,849", "icon": "img:ph_mountain_everest", "lines": ["8,849 m", "TOP OF THE", "WORLD"], "vname": "EVEREST"}
+  ]
+}
