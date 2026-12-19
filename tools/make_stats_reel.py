@@ -391,6 +391,10 @@ def draw_flag(im, code, Z):
         for (p1, p2) in (((0, 0), (fw, fh)), ((fw, 0), (0, fh))): d.line([p1, p2], fill=Wt, width=int(fh / 6)); d.line([p1, p2], fill=R, width=int(fh / 16))
         d.rectangle([fw / 2 - fh / 6, 0, fw / 2 + fh / 6, fh], fill=Wt); d.rectangle([0, fh / 2 - fh / 6, fw, fh / 2 + fh / 6], fill=Wt)
         d.rectangle([fw / 2 - fh / 10, 0, fw / 2 + fh / 10, fh], fill=R); d.rectangle([0, fh / 2 - fh / 10, fw, fh / 2 + fh / 10], fill=R)
+    elif c in ("MAR", "MOR"):  # Morocco: red field, green five-point star outline
+        f.paste((193, 39, 45), [0, 0, fw, fh]); cx, cy, r = fw / 2, fh / 2, fh * 0.3
+        pts = [(cx + r * math.cos(-math.pi / 2 + k * 4 * math.pi / 5), cy + r * math.sin(-math.pi / 2 + k * 4 * math.pi / 5)) for k in range(6)]
+        d.line(pts, fill=(0, 98, 51), width=max(2, int(fh / 22)), joint="curve")
     elif c in ("PAK",):
         f.paste((1, 65, 28), [0, 0, fw, fh]); d.rectangle([0, 0, fw / 4, fh], fill=Wt)
         cx, cy, r = fw * 0.62, fh / 2, fh * 0.3; d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=Wt); d.ellipse([cx - r * 0.75, cy - r * 1.05, cx + r * 1.1, cy + r * 0.7], fill=(1, 65, 28))

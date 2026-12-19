@@ -1,0 +1,179 @@
+{
+  "slug": "fastest-trains-world",
+  "date": "2026-12-20",
+  "out": "videos/2026-12-20-stats-fastest-trains-world.mp4",
+  "cover_out": "images/2026-12-20-stats-fastest-trains-world-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "world",
+  "pillar_icon": "star",
+  "intro": [
+    "TEZ TRAINS",
+    "DUNIYA vs VANDE BHARAT",
+    "Top speed in passenger service (km/h)"
+  ],
+  "header": "FASTEST TRAINS vs INDIA",
+  "outro": [
+    "FASTEST TRAINS",
+    "World vs Vande Bharat · km/h"
+  ],
+  "question": "Which train would you ride first?",
+  "twist": [
+    "THE TWIST:  Fuxing is 2.7x Vande Bharat",
+    "India's bullet train (Mumbai-Ahmedabad) aims for 320"
+  ],
+  "sources": "Sources: Business Today Nov 2026 · Statista/Railway Technology · WEF · operator data · latest available",
+  "value_caption": "KM/H TOP SPEED",
+  "count_fmt": "{:.0f}",
+  "cover": {
+    "title": [
+      "FASTEST TRAINS",
+      "WORLD vs INDIA",
+      "top speed · km/h"
+    ],
+    "hero": 9,
+    "pill": "350 KM/H vs 130!",
+    "question": "Guess No. 1?"
+  },
+  "items": [
+    {
+      "small": "India",
+      "big": "VANDE BHARAT",
+      "sub": "SEMI HIGH-SPEED",
+      "value": 130,
+      "value_text": "130",
+      "icon": "img:ph_train_vande_bharat",
+      "lines": [
+        "NOW 130 km/h",
+        "RATED 160",
+        "KAVACH TRIALS"
+      ],
+      "vname": "VANDE B."
+    },
+    {
+      "small": "China",
+      "big": "MAGLEV",
+      "sub": "SHANGHAI",
+      "value": 300,
+      "value_text": "300",
+      "icon": "img:ph_train_shanghai_maglev",
+      "lines": [
+        "300 km/h",
+        "WAS 431!",
+        "CUT IN 2021"
+      ],
+      "vname": "MAGLEV"
+    },
+    {
+      "small": "Italy",
+      "big": "FRECCIAROSSA",
+      "sub": "FRECCIAROSSA 1000",
+      "value": 300,
+      "value_text": "300",
+      "icon": "img:ph_train_frecciarossa",
+      "lines": [
+        "300 km/h",
+        "'RED ARROW'",
+        "BUILT FOR 360"
+      ],
+      "vname": "FRECCIA"
+    },
+    {
+      "small": "Germany",
+      "big": "ICE 3",
+      "sub": "INTERCITY EXP.",
+      "value": 300,
+      "value_text": "300",
+      "icon": "img:ph_train_ice",
+      "lines": [
+        "300 km/h",
+        "330 IF LATE!",
+        "DEUTSCHE BAHN"
+      ],
+      "vname": "ICE 3"
+    },
+    {
+      "small": "S. Korea",
+      "big": "KTX",
+      "sub": "KOREA TRAIN EXP.",
+      "value": 305,
+      "value_text": "305",
+      "icon": "img:ph_train_ktx",
+      "lines": [
+        "305 km/h",
+        "SEOUL-BUSAN",
+        "IN ~2.5 HRS"
+      ],
+      "vname": "KTX"
+    },
+    {
+      "small": "Spain",
+      "big": "AVE",
+      "sub": "ALTA VELOCIDAD",
+      "value": 310,
+      "value_text": "310",
+      "icon": "img:ph_train_ave",
+      "lines": [
+        "310 km/h",
+        "MADRID-",
+        "BARCELONA"
+      ],
+      "vname": "AVE"
+    },
+    {
+      "small": "Morocco",
+      "big": "AL BORAQ",
+      "sub": "TANGIER-CASA",
+      "value": 320,
+      "value_text": "320",
+      "icon": "flag:MAR",
+      "lines": [
+        "320 km/h",
+        "AFRICA'S",
+        "FASTEST"
+      ],
+      "vname": "AL BORAQ"
+    },
+    {
+      "small": "France",
+      "big": "TGV",
+      "sub": "GRANDE VITESSE",
+      "value": 320,
+      "value_text": "320",
+      "icon": "img:ph_train_tgv",
+      "lines": [
+        "320 km/h",
+        "RECORD 575",
+        "(TEST, 2007)"
+      ],
+      "vname": "TGV"
+    },
+    {
+      "small": "Japan",
+      "big": "SHINKANSEN",
+      "sub": "E5 SERIES",
+      "value": 320,
+      "value_text": "320",
+      "icon": "img:ph_train_shinkansen",
+      "lines": [
+        "320 km/h",
+        "BULLET TRAIN",
+        "SINCE 1964"
+      ],
+      "vname": "SHINKANS."
+    },
+    {
+      "small": "China",
+      "big": "FUXING",
+      "sub": "CR400 SERIES",
+      "value": 350,
+      "value_text": "350",
+      "icon": "img:ph_train_fuxing",
+      "lines": [
+        "350 km/h",
+        "BEIJING-",
+        "SHANGHAI"
+      ],
+      "vname": "FUXING"
+    }
+  ]
+}
