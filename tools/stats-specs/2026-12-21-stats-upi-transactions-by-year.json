@@ -1,0 +1,30 @@
+{
+  "slug": "upi-transactions-by-year",
+  "date": "2026-12-21",
+  "out": "videos/2026-12-21-stats-upi-transactions-by-year.mp4",
+  "cover_out": "images/2026-12-21-stats-upi-transactions-by-year-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "money",
+  "pillar_icon": "coin",
+  "intro": ["UPI KA TOOFAN", "10 SAAL, 13,000x GROWTH", "UPI transactions per financial year (crore)"],
+  "header": "UPI · CRORE TXNS PER YEAR",
+  "outro": ["UPI BY YEAR", "FY17 to FY26 · crore transactions"],
+  "question": "Aap din mein kitni baar UPI karte ho?",
+  "twist": ["THE TWIST:  66 crore UPI txns EVERY DAY", "FY26 = 24,162 crore · ~263x of FY18 in 8 years"],
+  "sources": "Sources: NPCI · Lok Sabha replies (Jul 2026, Aug 2025) · RBI Annual Report 2018-19",
+  "value_caption": "CRORE TXNS",
+  "count_fmt": "{:,.0f}",
+  "cover": {"title": ["UPI BY YEAR", "1.8 CR → 24,162 CR", "10 years of UPI"], "hero": 9, "pill": "66 CRORE TXNS A DAY!", "question": "Guess FY26?"},
+  "items": [
+    {"small": "Launch year", "big": "FY 2016-17", "sub": "UPI STARTS", "value": 1.8, "value_text": "1.8", "icon": "img:upi-phone", "lines": ["~1.8 CRORE", "LAUNCHED 2016", "DEMONETISATION"], "vname": "FY17"},
+    {"small": "Year 2", "big": "FY 2017-18", "sub": "EARLY DAYS", "value": 92, "value_text": "92", "icon": "img:ph_phone_android", "lines": ["92 CRORE", "₹1.1 LAKH CR", "VALUE"], "vname": "FY18"},
+    {"small": "Year 3", "big": "FY 2018-19", "sub": "BEATS DEBIT CARD", "value": 535, "value_text": "535", "icon": "img:bank-card", "lines": ["535 CRORE", "5.8x JUMP", "> DEBIT CARDS"], "vname": "FY19"},
+    {"small": "Year 4", "big": "FY 2019-20", "sub": "QR EVERYWHERE", "value": 1252, "value_text": "1,252", "icon": "img:ph_phone_qr", "lines": ["1,252 CRORE", "1 BN/MONTH", "OCT 2019"], "vname": "FY20"},
+    {"small": "Year 5", "big": "FY 2020-21", "sub": "LOCKDOWN YEAR", "value": 2233, "value_text": "2,233", "icon": "img:ph_phone_family", "lines": ["2,233 CRORE", "CONTACTLESS", "PAYMENTS"], "vname": "FY21"},
+    {"small": "Year 6", "big": "FY 2021-22", "sub": "DOUBLES AGAIN", "value": 4596, "value_text": "4,596", "icon": "img:ph_phone_shop", "lines": ["4,596 CRORE", "₹84 LAKH CR", "VALUE"], "vname": "FY22"},
+    {"small": "Year 7", "big": "FY 2022-23", "sub": "KIRANA TO MALL", "value": 8371, "value_text": "8,371", "icon": "img:ph_phone_student", "lines": ["8,371 CRORE", "1.8x JUMP", "ALL INDIA"], "vname": "FY23"},
+    {"small": "Year 8", "big": "FY 2023-24", "sub": "13K CRORE CLUB", "value": 13113, "value_text": "13,113", "icon": "img:rupee-notes", "lines": ["13,113 CRORE", "1.6x JUMP", "WORLD NO. 1"], "vname": "FY24"},
+    {"small": "Year 9", "big": "FY 2024-25", "sub": "₹261 LAKH CR", "value": 18587, "value_text": "18,587", "icon": "img:ph_phone_5g", "lines": ["18,587 CRORE", "₹261 LAKH CR", "VALUE"], "vname": "FY25"},
+    {"small": "Latest", "big": "FY 2025-26", "sub": "ALL-TIME HIGH", "value": 24162, "value_text": "24,162", "icon": "img:ph_phone_concert", "lines": ["24,162 CRORE", "₹314 LAKH CR", "VALUE"], "vname": "FY26"}
+  ]
+}
