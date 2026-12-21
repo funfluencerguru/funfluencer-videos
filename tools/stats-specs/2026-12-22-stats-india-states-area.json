@@ -1,0 +1,179 @@
+{
+  "slug": "india-states-area",
+  "date": "2026-12-22",
+  "out": "videos/2026-12-22-stats-india-states-area.mp4",
+  "cover_out": "images/2026-12-22-stats-india-states-area-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "geo",
+  "intro": [
+    "SABSE BADA",
+    "KAUN SA STATE?",
+    "Top 10 Indian states by area (sq km)"
+  ],
+  "header": "BIGGEST STATES · BY AREA",
+  "outro": [
+    "BIGGEST STATES",
+    "Top 10 of India by area (sq km)"
+  ],
+  "question": "Aapka state list mein hai?",
+  "twist": [
+    "THE TWIST:  MP was No. 1 till 2000!",
+    "Then Chhattisgarh split · 92 Goas fit in Rajasthan"
+  ],
+  "sources": "Sources: Census 2011 areas via SPM IAS, Vedantu, Wikipedia · AP after 2014",
+  "value_caption": "SQ KM",
+  "count_fmt": "{:.1f}K",
+  "pillar_icon": "star",
+  "cover": {
+    "title": [
+      "SABSE BADA",
+      "STATE?",
+      "Top 10 by area"
+    ],
+    "hero": 9,
+    "pill": "= 92 GOAs!",
+    "question": "Guess No. 1?"
+  },
+  "items": [
+    {
+      "small": "No. 10",
+      "big": "TAMIL",
+      "sub": "NADU",
+      "value": 130.06,
+      "value_text": "130.1K",
+      "icon": "img:ph_tamilnadu",
+      "lines": [
+        "TEMPLE STATE",
+        "EAST COAST",
+        "= 35 GOAs"
+      ],
+      "vname": "TAMILNADU"
+    },
+    {
+      "small": "No. 9",
+      "big": "CHHATTISGARH",
+      "sub": "BORN IN 2000",
+      "value": 135.192,
+      "value_text": "135.2K",
+      "icon": "img:ph_chhattisgarh",
+      "lines": [
+        "WAS PART OF",
+        "MP TILL 2000",
+        "= 37 GOAs"
+      ],
+      "vname": "CHHATTIS."
+    },
+    {
+      "small": "No. 8",
+      "big": "ODISHA",
+      "sub": "EAST COAST",
+      "value": 155.707,
+      "value_text": "155.7K",
+      "icon": "img:ph_odisha",
+      "lines": [
+        "BAY OF BENGAL",
+        "COAST",
+        "= 42 GOAs"
+      ],
+      "vname": "ODISHA"
+    },
+    {
+      "small": "No. 7",
+      "big": "ANDHRA",
+      "sub": "PRADESH",
+      "value": 162.968,
+      "value_text": "163.0K",
+      "icon": "img:ph_andhrapradesh",
+      "lines": [
+        "AFTER 2014",
+        "TELANGANA SPLIT",
+        "= 44 GOAs"
+      ],
+      "vname": "ANDHRA"
+    },
+    {
+      "small": "No. 6",
+      "big": "KARNATAKA",
+      "sub": "SOUTH INDIA",
+      "value": 191.791,
+      "value_text": "191.8K",
+      "icon": "img:ph_karnataka",
+      "lines": [
+        "BIGGEST STATE",
+        "IN THE SOUTH",
+        "= 52 GOAs"
+      ],
+      "vname": "KARNATAKA"
+    },
+    {
+      "small": "No. 5",
+      "big": "GUJARAT",
+      "sub": "WEST COAST",
+      "value": 196.024,
+      "value_text": "196.0K",
+      "icon": "img:ph_gujarat",
+      "lines": [
+        "LONGEST",
+        "COASTLINE",
+        "= 53 GOAs"
+      ],
+      "vname": "GUJARAT"
+    },
+    {
+      "small": "No. 4",
+      "big": "UTTAR",
+      "sub": "PRADESH",
+      "value": 240.928,
+      "value_text": "240.9K",
+      "icon": "img:ph_uttarpradesh",
+      "lines": [
+        "NO. 1 IN PEOPLE",
+        "NO. 4 IN AREA",
+        "= 65 GOAs"
+      ],
+      "vname": "UP"
+    },
+    {
+      "small": "No. 3",
+      "big": "MAHARASHTRA",
+      "sub": "WEST INDIA",
+      "value": 307.713,
+      "value_text": "307.7K",
+      "icon": "img:ph_maharashtra",
+      "lines": [
+        "MISSED NO. 2",
+        "BY 539 SQ KM!",
+        "= 83 GOAs"
+      ],
+      "vname": "MAHARASH."
+    },
+    {
+      "small": "No. 2",
+      "big": "M.P.",
+      "sub": "MADHYA PRADESH",
+      "value": 308.252,
+      "value_text": "308.3K",
+      "icon": "img:ph_madhyapradesh",
+      "lines": [
+        "NO. 1 STATE",
+        "TILL YEAR 2000",
+        "= 83 GOAs"
+      ],
+      "vname": "MP"
+    },
+    {
+      "small": "No. 1",
+      "big": "RAJASTHAN",
+      "sub": "DESERT STATE",
+      "value": 342.239,
+      "value_text": "342.2K",
+      "icon": "img:ph_rajasthan",
+      "lines": [
+        "10.4% OF INDIA",
+        "BEATS ITALY!",
+        "= 92 GOAs"
+      ],
+      "vname": "RAJASTHAN"
+    }
+  ]
+}
