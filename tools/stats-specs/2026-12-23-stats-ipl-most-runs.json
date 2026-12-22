@@ -1,0 +1,30 @@
+{
+  "slug": "ipl-most-runs",
+  "date": "2026-12-23",
+  "out": "videos/2026-12-23-stats-ipl-most-runs.mp4",
+  "cover_out": "images/2026-12-23-stats-ipl-most-runs-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "cricket",
+  "intro": ["IPL RUNS", "ALL-TIME TOP 10", "Most IPL runs, 2008 to 2026 season"],
+  "header": "TOP 10 · MOST IPL RUNS",
+  "outro": ["MOST RUNS IN IPL HISTORY", "Top 10 after IPL 2026"],
+  "question": "Kohli ka record kaun todega?",
+  "twist": ["Kohli leads No. 2 by 2,007 runs!", "All 9,336 runs for just one team: Bengaluru"],
+  "sources": "Sources: myKhel · Outlook India · Business Standard · Wikipedia (after IPL 2026)",
+  "value_caption": "IPL RUNS",
+  "count_fmt": "{:,.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["MOST IPL RUNS", "ALL-TIME TOP 10", "2008 to 2026"], "hero": 9, "pill": "KOHLI: 9,336 RUNS!", "question": "Guess No. 3?"},
+  "items": [
+    {"small": "Mr 360", "big": "DE VILLIERS", "sub": "AB", "value": 5162, "value_text": "5,162", "icon": "flag:SA", "lines": ["5,162 RUNS", "184 MATCHES", "SOUTH AFRICA"], "vname": "AB"},
+    {"small": "Crossed 5K in 2026", "big": "SAMSON", "sub": "SANJU", "value": 5181, "value_text": "5,181", "icon": "flag:IND", "lines": ["5,181 RUNS", "191 MATCHES", "5 HUNDREDS"], "vname": "SAMSON"},
+    {"small": "Mr Classy", "big": "RAHANE", "sub": "AJINKYA", "value": 5367, "value_text": "5,367", "icon": "flag:IND", "lines": ["5,367 RUNS", "212 MATCHES", "2 HUNDREDS"], "vname": "RAHANE"},
+    {"small": "Thala", "big": "DHONI", "sub": "MS DHONI", "value": 5439, "value_text": "5,439", "icon": "flag:IND", "lines": ["5,439 RUNS", "278 MATCHES", "5 TITLES (C)"], "vname": "DHONI"},
+    {"small": "Mr IPL", "big": "RAINA", "sub": "SURESH", "value": 5528, "value_text": "5,528", "icon": "flag:IND", "lines": ["5,528 RUNS", "205 MATCHES", "CHINNA THALA"], "vname": "RAINA"},
+    {"small": "Classy opener", "big": "RAHUL", "sub": "KL RAHUL", "value": 5815, "value_text": "5,815", "icon": "flag:IND", "lines": ["5,815 RUNS", "159 MATCHES", "593 IN 2026"], "vname": "RAHUL"},
+    {"small": "Top overseas", "big": "WARNER", "sub": "DAVID", "value": 6565, "value_text": "6,565", "icon": "flag:AUS", "lines": ["6,565 RUNS", "184 MATCHES", "3 ORANGE CAPS"], "vname": "WARNER"},
+    {"small": "Gabbar", "big": "DHAWAN", "sub": "SHIKHAR", "value": 6769, "value_text": "6,769", "icon": "flag:IND", "lines": ["6,769 RUNS", "222 MATCHES", "2 HUNDREDS"], "vname": "DHAWAN"},
+    {"small": "Hitman", "big": "ROHIT", "sub": "ROHIT SHARMA", "value": 7329, "value_text": "7,329", "icon": "flag:IND", "lines": ["7,329 RUNS", "281 MATCHES", "283 IN 2026"], "vname": "ROHIT"},
+    {"small": "King", "big": "KOHLI", "sub": "VIRAT", "value": 9336, "value_text": "9,336", "icon": "flag:IND", "lines": ["9,336 RUNS", "283 MATCHES", "675 IN 2026"], "vname": "KOHLI"}
+  ]
+}
