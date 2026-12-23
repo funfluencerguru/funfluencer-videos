@@ -1,0 +1,179 @@
+{
+ "slug": "air-passengers-airports-india",
+ "date": "2026-12-24",
+ "out": "videos/2026-12-24-stats-air-passengers-airports-india.mp4",
+ "cover_out": "images/2026-12-24-stats-air-passengers-airports-india-cover.jpg",
+ "workdir": "/tmp/statsreel",
+ "theme": "city",
+ "intro": [
+  "TOP 10 AIRPORTS",
+  "SABSE BUSY KAUNSA?",
+  "Passengers in crore, April 2025 to March 2026"
+ ],
+ "header": "BUSIEST AIRPORTS · TOP 10",
+ "outro": [
+  "TOP 10 BUSIEST AIRPORTS",
+  "Crore passengers, FY 2025-26"
+ ],
+ "question": "Aapka airport list mein hai?",
+ "twist": [
+  "Goa's 2 airports together = No. 8!",
+  "Dabolim + Mopa 1.15 crore: more than Kochi or Pune"
+ ],
+ "sources": "Source: AAI traffic data FY 2025-26 (via Wikipedia, news reports) · rounded · latest full year",
+ "value_caption": "CRORE PASSENGERS",
+ "count_fmt": "{:.2f}",
+ "pillar_icon": "star",
+ "cover": {
+  "title": [
+   "TOP 10 AIRPORTS",
+   "INDIA KE SABSE BUSY",
+   "Passengers in crore"
+  ],
+  "hero": 9,
+  "pill": "NO. 1: 7.87 CRORE!",
+  "question": "Guess No. 1?"
+ },
+ "items": [
+  {
+   "small": "No. 10",
+   "big": "GUWAHATI",
+   "sub": "ASSAM",
+   "value": 0.66,
+   "value_text": "0.66",
+   "icon": "img:assam-tea-garden",
+   "lines": [
+    "66 LAKH",
+    "NORTH-EAST HUB",
+    "AAI DATA"
+   ],
+   "vname": "GUWAHATI"
+  },
+  {
+   "small": "No. 9",
+   "big": "PUNE",
+   "sub": "MAHARASHTRA",
+   "value": 1.1,
+   "value_text": "1.10",
+   "icon": "img:ph_city_pune",
+   "lines": [
+    "1.10 CRORE",
+    "UP 5.2%",
+    "FY 2025-26"
+   ],
+   "vname": "PUNE"
+  },
+  {
+   "small": "No. 8",
+   "big": "KOCHI",
+   "sub": "KERALA",
+   "value": 1.13,
+   "value_text": "1.13",
+   "icon": "img:ph_airport_kochi",
+   "lines": [
+    "1.13 CRORE",
+    "SOLAR AIRPORT",
+    "FY 2025-26"
+   ],
+   "vname": "KOCHI"
+  },
+  {
+   "small": "No. 7",
+   "big": "AHMEDABAD",
+   "sub": "GUJARAT",
+   "value": 1.38,
+   "value_text": "1.38",
+   "icon": "img:ph_city_ahmedabad",
+   "lines": [
+    "1.38 CRORE",
+    "GUJARAT'S NO. 1",
+    "FY 2025-26"
+   ],
+   "vname": "AHMEDABAD"
+  },
+  {
+   "small": "No. 6",
+   "big": "KOLKATA",
+   "sub": "WEST BENGAL",
+   "value": 2.11,
+   "value_text": "2.11",
+   "icon": "img:ph_city_kolkata",
+   "lines": [
+    "2.11 CRORE",
+    "DOWN 3.3%",
+    "FY 2025-26"
+   ],
+   "vname": "KOLKATA"
+  },
+  {
+   "small": "No. 5",
+   "big": "CHENNAI",
+   "sub": "TAMIL NADU",
+   "value": 2.3,
+   "value_text": "2.30",
+   "icon": "img:ph_tamilnadu",
+   "lines": [
+    "2.30 CRORE",
+    "UP 2.7%",
+    "FY 2025-26"
+   ],
+   "vname": "CHENNAI"
+  },
+  {
+   "small": "No. 4",
+   "big": "HYDERABAD",
+   "sub": "TELANGANA",
+   "value": 3.05,
+   "value_text": "3.05",
+   "icon": "img:ph_city_hyderabad",
+   "lines": [
+    "3.05 CRORE",
+    "SHAMSHABAD",
+    "FY 2025-26"
+   ],
+   "vname": "HYDERABAD"
+  },
+  {
+   "small": "No. 3",
+   "big": "BENGALURU",
+   "sub": "KARNATAKA",
+   "value": 4.45,
+   "value_text": "4.45",
+   "icon": "img:ph_airport_bengaluru",
+   "lines": [
+    "4.45 CRORE",
+    "SOUTH KA NO. 1",
+    "FY 2025-26"
+   ],
+   "vname": "BENGALURU"
+  },
+  {
+   "small": "No. 2",
+   "big": "MUMBAI",
+   "sub": "MAHARASHTRA",
+   "value": 5.53,
+   "value_text": "5.53",
+   "icon": "img:ph_airport_mumbai",
+   "lines": [
+    "5.53 CRORE",
+    "CSMIA AIRPORT",
+    "FY 2025-26"
+   ],
+   "vname": "MUMBAI"
+  },
+  {
+   "small": "No. 1",
+   "big": "DELHI",
+   "sub": "NATIONAL CAPITAL",
+   "value": 7.87,
+   "value_text": "7.87",
+   "icon": "img:ph_city_delhi",
+   "lines": [
+    "7.87 CRORE",
+    "IGI AIRPORT",
+    "FY 2025-26"
+   ],
+   "vname": "DELHI"
+  }
+ ]
+}

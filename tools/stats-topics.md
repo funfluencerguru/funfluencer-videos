@@ -69,3 +69,33 @@ How a daily run uses this file:
 | 51 | bollywood-most-expensive-films | bollywood-box-office | Most expensive Hindi films ever made (budget ₹ crore) | bollywood |
 | 52 | ipl-most-runs | cricket | Most runs in IPL history | cricket |
 | 53 | air-passengers-airports-india | india-cities | Busiest airports in India (passengers per year) | city |
+| 54 | t20i-most-wickets | cricket | Top 10: Most wickets in T20 internationals | cricket |
+| 55 | india-national-parks-area | india-geo | Top 10: Largest national parks in India (sq km) | geo |
+| 56 | largest-countries-area | world-vs-india | Top 10: Largest countries by area (lakh sq km, where India stands) | world |
+| 57 | ipl-most-wickets | cricket | Top 10: Most wickets in IPL history | cricket |
+| 58 | tallest-buildings-world | world-records | Top 10: Tallest buildings in the world (metres) | city |
+| 59 | gold-reserves-by-country | money-world | Top 10: Countries with the biggest gold reserves (tonnes, where India stands) | money |
+| 60 | moons-by-planet | science-fun | Planets by number of confirmed moons | space |
+| 61 | test-most-runs | cricket | Top 10: Most Test runs of all time | cricket |
+| 62 | india-metro-network-length | india-cities | Top 10: Longest metro networks in Indian cities (km) | city |
+| 63 | unesco-sites-by-country | world-vs-india | Top 10: Countries with the most UNESCO World Heritage Sites | world |
+| 64 | sensex-by-year | money-then-vs-now | Sensex level, 1980 to 2026 (one pillar per milestone year) | money |
+| 65 | odi-most-wickets | cricket | Top 10: Most ODI wickets of all time | cricket |
+| 66 | longest-rivers-world | science-fun | Top 10: Longest rivers in the world (km) | geo |
+| 67 | india-states-gdp | india-states | Top 10: Richest Indian states by GSDP (₹ lakh crore) | geo |
+| 68 | fifa-world-cup-titles | sports | FIFA World Cup titles by country | sports |
+| 69 | internet-users-by-country | youtube-internet | Internet users by country (crore, where India stands) | tech |
+| 70 | odi-highest-team-totals | cricket | Top 10: Highest team totals in ODIs | cricket |
+| 71 | heaviest-animals | science-fun | Top 10: Heaviest animals on earth (tonnes) | geo |
+| 72 | milk-production-states | india-states | Top 10: Milk-producing Indian states (million tonnes) | geo |
+| 73 | remittances-by-country | money-world | Top 10: Countries receiving the most money from abroad ($ billion) | money |
+| 74 | international-centuries | cricket | Top 10: Most international centuries, all formats | cricket |
+| 75 | planets-by-size | science-fun | Planets by diameter (thousand km, 8 planets) | space |
+| 76 | india-highest-peaks | india-geo | Top 10: Highest mountain peaks in India (metres) | geo |
+| 77 | asian-games-medals-india | sports | India's Asian Games medal count by Games | sports |
+| 78 | highest-dams-india | india-geo | Top 10: Tallest dams in India (metres) | geo |
+| 79 | test-highest-scores | cricket | Top 10: Highest individual scores in Test cricket | cricket |
+| 80 | tea-producing-countries | world-vs-india | Top 10: Tea-producing countries (lakh tonnes) | food |
+| 81 | india-states-coastline | india-states | Indian states by coastline length (km) | geo |
+| 82 | gst-collection-by-year | money-india | GST collection per year, FY18 to latest (₹ lakh crore) | money |
+| 83 | most-spoken-languages | world-records | Top 10: Most spoken languages in the world (crore speakers) | world |
