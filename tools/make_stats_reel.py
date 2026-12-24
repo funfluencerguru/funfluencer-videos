@@ -437,7 +437,23 @@ def draw_flag(im, code, Z):
         f.paste((0, 156, 59), [0, 0, fw, fh]); d.polygon([(fw * 0.08, fh / 2), (fw / 2, fh * 0.08), (fw * 0.92, fh / 2), (fw / 2, fh * 0.92)], fill=(255, 223, 0))
         r = fh * 0.24; d.ellipse([fw / 2 - r, fh / 2 - r, fw / 2 + r, fh / 2 + r], fill=(0, 39, 118))
     elif c in ("CAN",):
-        V([(216, 6, 33), Wt, Wt, (216, 6, 33)]); _star(d, fw / 2, fh / 2, fh * 0.28, (216, 6, 33))
+        V([(216, 6, 33), Wt, Wt, (216, 6, 33)])
+        half = [(0, -1), (0.2, -0.62), (0.42, -0.72), (0.32, -0.18), (0.6, -0.46), (0.68, -0.3), (0.98, -0.34), (0.86, -0.04), (1.0, 0.06), (0.48, 0.44), (0.54, 0.62), (0.06, 0.54), (0.06, 1.0)]
+        leaf = half + [(-x, y) for (x, y) in reversed(half)]; r = fh * 0.36
+        d.polygon([(fw / 2 + x * r, fh / 2 + y * r) for (x, y) in leaf], fill=(216, 6, 33))
+    elif c in ("KAZ",):  # sky blue, gold sun with rays, simplified eagle wings, ornament strip
+        gold = (255, 206, 30); f.paste((0, 171, 194), [0, 0, fw, fh]); cx, cy, r = fw * 0.53, fh * 0.42, fh * 0.17
+        for k in range(24):
+            a_ = k * math.pi / 12; d.line([(cx + r * 1.15 * math.cos(a_), cy + r * 1.15 * math.sin(a_)), (cx + r * 1.6 * math.cos(a_), cy + r * 1.6 * math.sin(a_))], fill=gold, width=max(2, int(fh / 50)))
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=gold)
+        wing = [(0, 0.3), (0.25, 0.22), (0.6, 0.2), (1.05, -0.1), (0.95, 0.25), (0.6, 0.48), (0.15, 0.5), (0, 0.62)]
+        d.polygon([(cx + x * fh * 0.36, cy + fh * 0.1 + y * fh * 0.36) for (x, y) in wing + [(-x, y) for (x, y) in reversed(wing)]], fill=gold)
+        for k in range(7):
+            y = fh * (k + 0.5) / 7; h = fh / 15; d.polygon([(fw * 0.03, y), (fw * 0.06, y - h), (fw * 0.09, y), (fw * 0.06, y + h)], fill=gold)
+    elif c in ("DZA", "ALG"):  # Algeria: green / white, red crescent and star
+        V([(0, 98, 51), Wt]); red = (210, 16, 52); cx, cy, r = fw / 2, fh / 2, fh * 0.25
+        cr = Image.new("L", (fw, fh), 0); cd = ImageDraw.Draw(cr); cd.ellipse([cx - r, cy - r, cx + r, cy + r], fill=255)
+        cd.ellipse([cx - r * 0.55, cy - r * 0.8, cx + r * 1.05, cy + r * 0.8], fill=0); f.paste(red, (0, 0), cr); _star(d, cx + r * 0.3, cy, r * 0.5, red)
     elif c in ("KOR",):
         r = fh * 0.22; d.pieslice([fw / 2 - r, fh / 2 - r, fw / 2 + r, fh / 2 + r], 180, 360, fill=(205, 46, 58)); d.pieslice([fw / 2 - r, fh / 2 - r, fw / 2 + r, fh / 2 + r], 0, 180, fill=(0, 71, 160))
     elif c in ("UAE", "ARE"):

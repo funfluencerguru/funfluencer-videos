@@ -1,0 +1,179 @@
+{
+ "slug": "largest-countries-area",
+ "date": "2026-12-25",
+ "out": "videos/2026-12-25-stats-largest-countries-area.mp4",
+ "cover_out": "images/2026-12-25-stats-largest-countries-area-cover.jpg",
+ "workdir": "/tmp/statsreel",
+ "theme": "world",
+ "intro": [
+  "TOP 10 DESH",
+  "SABSE BADA KAUN?",
+  "Total area in lakh sq km"
+ ],
+ "header": "LARGEST COUNTRIES · TOP 10",
+ "outro": [
+  "TOP 10 BY AREA",
+  "Total area, lakh sq km"
+ ],
+ "question": "India ka rank pata tha?",
+ "twist": [
+  "Russia = 5.2 × India in size!",
+  "But India has about 10 × Russia's people"
+ ],
+ "sources": "Sources: CIA World Factbook, Worldometer, UN WPP 2024 · total area incl. lakes & rivers",
+ "value_caption": "LAKH SQ KM",
+ "count_fmt": "{:.2f}",
+ "pillar_icon": "star",
+ "cover": {
+  "title": [
+   "TOP 10 DESH",
+   "SABSE BADA KAUN?",
+   "Area in lakh sq km"
+  ],
+  "hero": 3,
+  "pill": "INDIA KA RANK?",
+  "question": "Guess No. 1?"
+ },
+ "items": [
+  {
+   "small": "No. 10",
+   "big": "ALGERIA",
+   "sub": "AFRICA'S BIGGEST",
+   "value": 23.82,
+   "value_text": "23.82",
+   "icon": "flag:DZA",
+   "lines": [
+    "2.38M SQ KM",
+    "0.72 × INDIA",
+    "SAHARA DESERT"
+   ],
+   "vname": "ALGERIA"
+  },
+  {
+   "small": "No. 9",
+   "big": "KAZAKHSTAN",
+   "sub": "CENTRAL ASIA",
+   "value": 27.25,
+   "value_text": "27.25",
+   "icon": "flag:KAZ",
+   "lines": [
+    "2.72M SQ KM",
+    "0.83 × INDIA",
+    "NO OCEAN COAST"
+   ],
+   "vname": "KAZAKH"
+  },
+  {
+   "small": "No. 8",
+   "big": "ARGENTINA",
+   "sub": "SOUTH AMERICA",
+   "value": 27.8,
+   "value_text": "27.80",
+   "icon": "flag:ARG",
+   "lines": [
+    "2.78M SQ KM",
+    "0.85 × INDIA",
+    "JUST BEHIND US"
+   ],
+   "vname": "ARGENTINA"
+  },
+  {
+   "small": "No. 7",
+   "big": "INDIA",
+   "sub": "APNA DESH",
+   "value": 32.87,
+   "value_text": "32.87",
+   "icon": "flag:IND",
+   "lines": [
+    "3.29M SQ KM",
+    "7TH IN WORLD",
+    "NO.1 IN PEOPLE"
+   ],
+   "vname": "INDIA"
+  },
+  {
+   "small": "No. 6",
+   "big": "AUSTRALIA",
+   "sub": "COUNTRY+CONTINENT",
+   "value": 77.41,
+   "value_text": "77.41",
+   "icon": "flag:AUS",
+   "lines": [
+    "7.74M SQ KM",
+    "2.4 × INDIA",
+    "OUTBACK LAND"
+   ],
+   "vname": "AUSTRALIA"
+  },
+  {
+   "small": "No. 5",
+   "big": "BRAZIL",
+   "sub": "SOUTH AMERICA",
+   "value": 85.16,
+   "value_text": "85.16",
+   "icon": "flag:BRA",
+   "lines": [
+    "8.52M SQ KM",
+    "2.6 × INDIA",
+    "AMAZON FOREST"
+   ],
+   "vname": "BRAZIL"
+  },
+  {
+   "small": "No. 4",
+   "big": "CHINA",
+   "sub": "PADOSI",
+   "value": 95.97,
+   "value_text": "95.97",
+   "icon": "flag:CHN",
+   "lines": [
+    "9.60M SQ KM",
+    "2.9 × INDIA",
+    "JUST 1 TIMEZONE"
+   ],
+   "vname": "CHINA"
+  },
+  {
+   "small": "No. 3",
+   "big": "USA",
+   "sub": "AMERICA",
+   "value": 98.34,
+   "value_text": "98.34",
+   "icon": "flag:USA",
+   "lines": [
+    "9.83M SQ KM",
+    "3 × INDIA",
+    "INCL. ALASKA"
+   ],
+   "vname": "USA"
+  },
+  {
+   "small": "No. 2",
+   "big": "CANADA",
+   "sub": "NORTH AMERICA",
+   "value": 99.85,
+   "value_text": "99.85",
+   "icon": "flag:CAN",
+   "lines": [
+    "9.98M SQ KM",
+    "3 × INDIA",
+    "LONGEST COAST"
+   ],
+   "vname": "CANADA"
+  },
+  {
+   "small": "No. 1",
+   "big": "RUSSIA",
+   "sub": "EUROPE + ASIA",
+   "value": 170.98,
+   "value_text": "170.98",
+   "icon": "flag:RUS",
+   "lines": [
+    "17.10M SQ KM",
+    "5.2 × INDIA",
+    "11 TIME ZONES"
+   ],
+   "vname": "RUSSIA"
+  }
+ ]
+}
