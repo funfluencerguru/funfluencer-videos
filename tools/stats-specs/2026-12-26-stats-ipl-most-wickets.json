@@ -1,0 +1,179 @@
+{
+ "slug": "ipl-most-wickets",
+ "date": "2026-12-26",
+ "out": "videos/2026-12-26-stats-ipl-most-wickets.mp4",
+ "cover_out": "images/2026-12-26-stats-ipl-most-wickets-cover.jpg",
+ "workdir": "/tmp/statsreel",
+ "theme": "cricket",
+ "intro": [
+  "IPL WICKETS",
+  "ALL-TIME TOP 10",
+  "Most IPL wickets, 2008 to 2026 season"
+ ],
+ "header": "TOP 10 · MOST IPL WICKETS",
+ "outro": [
+  "MOST WICKETS IN IPL",
+  "Top 10 after IPL 2026"
+ ],
+ "question": "2027 mein No. 1 kaun hoga?",
+ "twist": [
+  "Only 7 wickets between No. 1 and 2!",
+  "In 2026: Bhuvi took 28, Chahal took 12"
+ ],
+ "sources": "Sources: myKhel · Business Standard · Wikipedia (after IPL 2026)",
+ "value_caption": "IPL WICKETS",
+ "count_fmt": "{:,.0f}",
+ "pillar_icon": "star",
+ "cover": {
+  "title": [
+   "MOST IPL WICKETS",
+   "ALL-TIME TOP 10",
+   "2008 to 2026"
+  ],
+  "hero": 9,
+  "pill": "CHAHAL: 233 WICKETS!",
+  "question": "Guess No. 2?"
+ },
+ "items": [
+  {
+   "small": "Hat-trick king",
+   "big": "MISHRA",
+   "sub": "AMIT",
+   "value": 174,
+   "value_text": "174",
+   "icon": "flag:IND",
+   "lines": [
+    "174 WICKETS",
+    "162 MATCHES",
+    "3 HAT-TRICKS"
+   ],
+   "vname": "MISHRA"
+  },
+  {
+   "small": "Afghan magician",
+   "big": "RASHID",
+   "sub": "RASHID KHAN",
+   "value": 179,
+   "value_text": "179",
+   "icon": "flag:AFG",
+   "lines": [
+    "179 WICKETS",
+    "21 IN 2026",
+    "LEG SPIN"
+   ],
+   "vname": "RASHID"
+  },
+  {
+   "small": "Sir Jadeja",
+   "big": "JADEJA",
+   "sub": "RAVINDRA",
+   "value": 180,
+   "value_text": "180",
+   "icon": "flag:IND",
+   "lines": [
+    "180 WICKETS",
+    "10 IN 2026",
+    "LEFT-ARM SPIN"
+   ],
+   "vname": "JADEJA"
+  },
+  {
+   "small": "Champion",
+   "big": "BRAVO",
+   "sub": "DWAYNE",
+   "value": 183,
+   "value_text": "183",
+   "icon": "flag:WI",
+   "lines": [
+    "183 WICKETS",
+    "161 MATCHES",
+    "2 PURPLE CAPS"
+   ],
+   "vname": "BRAVO"
+  },
+  {
+   "small": "Carrom ball",
+   "big": "ASHWIN",
+   "sub": "RAVICHANDRAN",
+   "value": 187,
+   "value_text": "187",
+   "icon": "flag:IND",
+   "lines": [
+    "187 WICKETS",
+    "221 MATCHES",
+    "OFF SPIN"
+   ],
+   "vname": "ASHWIN"
+  },
+  {
+   "small": "Yorker king",
+   "big": "BUMRAH",
+   "sub": "JASPRIT",
+   "value": 187,
+   "value_text": "187",
+   "icon": "flag:IND",
+   "lines": [
+    "187 WICKETS",
+    "158 MATCHES",
+    "ONLY 4 IN 2026"
+   ],
+   "vname": "BUMRAH"
+  },
+  {
+   "small": "Googly master",
+   "big": "CHAWLA",
+   "sub": "PIYUSH",
+   "value": 192,
+   "value_text": "192",
+   "icon": "flag:IND",
+   "lines": [
+    "192 WICKETS",
+    "192 MATCHES",
+    "LEG SPIN"
+   ],
+   "vname": "CHAWLA"
+  },
+  {
+   "small": "Top overseas",
+   "big": "NARINE",
+   "sub": "SUNIL",
+   "value": 207,
+   "value_text": "207",
+   "icon": "flag:WI",
+   "lines": [
+    "207 WICKETS",
+    "15 IN 2026",
+    "ONE TEAM: KKR"
+   ],
+   "vname": "NARINE"
+  },
+  {
+   "small": "Swing king",
+   "big": "BHUVI",
+   "sub": "BHUVNESHWAR",
+   "value": 226,
+   "value_text": "226",
+   "icon": "flag:IND",
+   "lines": [
+    "226 WICKETS",
+    "28 IN 2026",
+    "2 PURPLE CAPS"
+   ],
+   "vname": "BHUVI"
+  },
+  {
+   "small": "Spin king",
+   "big": "CHAHAL",
+   "sub": "YUZVENDRA",
+   "value": 233,
+   "value_text": "233",
+   "icon": "flag:IND",
+   "lines": [
+    "233 WICKETS",
+    "12 IN 2026",
+    "FIRST TO 200"
+   ],
+   "vname": "CHAHAL"
+  }
+ ]
+}
