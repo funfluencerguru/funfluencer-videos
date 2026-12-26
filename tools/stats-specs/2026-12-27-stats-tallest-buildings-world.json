@@ -1,0 +1,179 @@
+{
+ "slug": "tallest-buildings-world",
+ "date": "2026-12-27",
+ "out": "videos/2026-12-27-stats-tallest-buildings-world.mp4",
+ "cover_out": "images/2026-12-27-stats-tallest-buildings-world-cover.jpg",
+ "workdir": "/tmp/statsreel",
+ "theme": "city",
+ "intro": [
+  "SABSE UNCHI",
+  "DUNIYA KI BUILDINGS",
+  "Top 10 tallest completed (metres)"
+ ],
+ "header": "WORLD'S TALLEST · TOP 10",
+ "outro": [
+  "WORLD'S TALLEST",
+  "Top 10 buildings (metres)"
+ ],
+ "question": "Burj Khalifa ke top pe jaoge?",
+ "twist": [
+  "Burj Khalifa's record is in danger!",
+  "Jeddah Tower: 500 m+ already, target 1,000 m+ by 2028"
+ ],
+ "sources": "Sources: CTBUH Skyscraper Center, Wikipedia, Time Out Riyadh · completed only · Dec 2026",
+ "value_caption": "METRES TALL",
+ "count_fmt": "{:.0f} m",
+ "pillar_icon": "star",
+ "cover": {
+  "title": [
+   "SABSE UNCHI",
+   "BUILDINGS",
+   "Top 10 in the world"
+  ],
+  "hero": 9,
+  "pill": "5 OF 10 IN CHINA!",
+  "question": "Guess No. 2?"
+ },
+ "items": [
+  {
+   "small": "China",
+   "big": "CITIC TOWER",
+   "sub": "BEIJING",
+   "value": 527.7,
+   "value_text": "528 m",
+   "icon": "flag:CHN",
+   "lines": [
+    "527.7 m",
+    "109 FLOORS",
+    "BUILT 2018"
+   ],
+   "vname": "CITIC"
+  },
+  {
+   "small": "CTF Centre",
+   "big": "TIANJIN",
+   "sub": "CHINA",
+   "value": 530,
+   "value_text": "530 m",
+   "icon": "flag:CHN",
+   "lines": [
+    "97 FLOORS",
+    "TIED AT 530 m",
+    "BUILT 2019"
+   ],
+   "vname": "TIANJIN"
+  },
+  {
+   "small": "CTF Centre",
+   "big": "GUANGZHOU",
+   "sub": "CHINA",
+   "value": 530,
+   "value_text": "530 m",
+   "icon": "flag:CHN",
+   "lines": [
+    "111 FLOORS",
+    "TIED AT 530 m",
+    "BUILT 2016"
+   ],
+   "vname": "GUANGZHOU"
+  },
+  {
+   "small": "World Trade Ctr",
+   "big": "ONE WTC",
+   "sub": "NEW YORK",
+   "value": 541.3,
+   "value_text": "541 m",
+   "icon": "flag:USA",
+   "lines": [
+    "541.3 m",
+    "1,776 FEET",
+    "BUILT 2014"
+   ],
+   "vname": "ONE WTC"
+  },
+  {
+   "small": "South Korea",
+   "big": "LOTTE TOWER",
+   "sub": "SEOUL",
+   "value": 554.5,
+   "value_text": "555 m",
+   "icon": "flag:KOR",
+   "lines": [
+    "554.5 m",
+    "123 FLOORS",
+    "BUILT 2017"
+   ],
+   "vname": "LOTTE"
+  },
+  {
+   "small": "Finance Centre",
+   "big": "PING AN",
+   "sub": "SHENZHEN",
+   "value": 599.1,
+   "value_text": "599 m",
+   "icon": "flag:CHN",
+   "lines": [
+    "599.1 m",
+    "115 FLOORS",
+    "BUILT 2017"
+   ],
+   "vname": "PING AN"
+  },
+  {
+   "small": "Royal",
+   "big": "CLOCK TOWER",
+   "sub": "MAKKAH",
+   "value": 601,
+   "value_text": "601 m",
+   "icon": "flag:SAU",
+   "lines": [
+    "601 m",
+    "120 FLOORS",
+    "BUILT 2012"
+   ],
+   "vname": "CLOCK T."
+  },
+  {
+   "small": "China's No. 1",
+   "big": "SHANGHAI",
+   "sub": "TOWER · CHINA",
+   "value": 632,
+   "value_text": "632 m",
+   "icon": "flag:CHN",
+   "lines": [
+    "632 m",
+    "128 FLOORS",
+    "BUILT 2015"
+   ],
+   "vname": "SHANGHAI"
+  },
+  {
+   "small": "Malaysia",
+   "big": "MERDEKA 118",
+   "sub": "KUALA LUMPUR",
+   "value": 678.9,
+   "value_text": "679 m",
+   "icon": "flag:MYS",
+   "lines": [
+    "678.9 m",
+    "118 FLOORS",
+    "BUILT 2023"
+   ],
+   "vname": "MERDEKA"
+  },
+  {
+   "small": "World No. 1",
+   "big": "BURJ KHALIFA",
+   "sub": "DUBAI",
+   "value": 828,
+   "value_text": "828 m",
+   "icon": "flag:UAE",
+   "lines": [
+    "163 FLOORS",
+    "2.75 × MINERVA",
+    "NO. 1 SINCE '10"
+   ],
+   "vname": "BURJ K."
+  }
+ ]
+}
