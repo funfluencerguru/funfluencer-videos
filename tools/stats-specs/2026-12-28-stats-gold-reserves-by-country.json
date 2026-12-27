@@ -1,0 +1,179 @@
+{
+ "slug": "gold-reserves-by-country",
+ "date": "2026-12-28",
+ "out": "videos/2026-12-28-stats-gold-reserves-by-country.mp4",
+ "cover_out": "images/2026-12-28-stats-gold-reserves-by-country-cover.jpg",
+ "workdir": "/tmp/statsreel",
+ "theme": "money",
+ "intro": [
+  "SONE KA RAJA",
+  "KISKE PAAS SABSE?",
+  "Central bank gold in tonnes"
+ ],
+ "header": "GOLD RESERVES · TOP 10",
+ "outro": [
+  "TOP 10 GOLD RESERVES",
+  "Central bank gold, tonnes"
+ ],
+ "question": "India ka rank pata tha?",
+ "twist": [
+  "Indian homes: ~25,000 tonnes (est.)",
+  "That is 3 × the gold of the US government!"
+ ],
+ "sources": "Sources: World Gold Council, RBI, PBoC, NBP, SNB, Jefferies · latest available 2026",
+ "value_caption": "TONNES",
+ "count_fmt": "{:,.0f}",
+ "pillar_icon": "coin",
+ "cover": {
+  "title": [
+   "TOP 10 DESH",
+   "SABSE ZYADA GOLD?",
+   "Reserves in tonnes"
+  ],
+  "hero": 2,
+  "pill": "INDIA KA RANK?",
+  "question": "Guess No. 1?"
+ },
+ "items": [
+  {
+   "small": "No. 10",
+   "big": "POLAND",
+   "sub": "EUROPE'S BIG BUYER",
+   "value": 700,
+   "value_text": "700",
+   "icon": "flag:POL",
+   "lines": [
+    "0.8 × INDIA",
+    "TARGET: 700 T",
+    "REACHED IN 2026"
+   ],
+   "vname": "POLAND"
+  },
+  {
+   "small": "No. 9",
+   "big": "JAPAN",
+   "sub": "EAST ASIA",
+   "value": 846,
+   "value_text": "846",
+   "icon": "flag:JPN",
+   "lines": [
+    "0.96 × INDIA",
+    "JUST BEHIND US",
+    "NO. 9 IN WORLD"
+   ],
+   "vname": "JAPAN"
+  },
+  {
+   "small": "No. 8",
+   "big": "INDIA",
+   "sub": "RBI KA SONA",
+   "value": 880.5,
+   "value_text": "880.5",
+   "icon": "flag:IND",
+   "lines": [
+    "740 T IN INDIA",
+    "140 T ABROAD",
+    "SEP 2026"
+   ],
+   "vname": "INDIA"
+  },
+  {
+   "small": "No. 7",
+   "big": "SWITZERLAND",
+   "sub": "ALPS KA KHAZANA",
+   "value": 1040,
+   "value_text": "1,040",
+   "icon": "flag:SUI",
+   "lines": [
+    "1.2 × INDIA",
+    "~90 LAKH LOG",
+    "SMALL COUNTRY"
+   ],
+   "vname": "SWISS"
+  },
+  {
+   "small": "No. 6",
+   "big": "RUSSIA",
+   "sub": "SELLING IN 2026",
+   "value": 2252,
+   "value_text": "2,252",
+   "icon": "flag:RUS",
+   "lines": [
+    "2.6 × INDIA",
+    "SELLING GOLD",
+    "NOV 2026"
+   ],
+   "vname": "RUSSIA"
+  },
+  {
+   "small": "No. 5",
+   "big": "FRANCE",
+   "sub": "EUROPE",
+   "value": 2437,
+   "value_text": "2,437",
+   "icon": "flag:FRA",
+   "lines": [
+    "2.8 × INDIA",
+    "NO. 5 IN WORLD",
+    "15 T TO ITALY"
+   ],
+   "vname": "FRANCE"
+  },
+  {
+   "small": "No. 4",
+   "big": "ITALY",
+   "sub": "EUROPE",
+   "value": 2452,
+   "value_text": "2,452",
+   "icon": "flag:ITA",
+   "lines": [
+    "2.8 × INDIA",
+    "JUST 3 TONNES",
+    "BEHIND CHINA"
+   ],
+   "vname": "ITALY"
+  },
+  {
+   "small": "No. 3",
+   "big": "CHINA",
+   "sub": "NEW NO. 3!",
+   "value": 2455,
+   "value_text": "2,455",
+   "icon": "flag:CHN",
+   "lines": [
+    "2.8 × INDIA",
+    "25 MONTHS OF",
+    "NONSTOP BUYING"
+   ],
+   "vname": "CHINA"
+  },
+  {
+   "small": "No. 2",
+   "big": "GERMANY",
+   "sub": "EUROPE'S NO. 1",
+   "value": 3350,
+   "value_text": "3,350",
+   "icon": "flag:GER",
+   "lines": [
+    "3.8 × INDIA",
+    "NO. 1 IN EUROPE",
+    "NO. 2 IN WORLD"
+   ],
+   "vname": "GERMANY"
+  },
+  {
+   "small": "No. 1",
+   "big": "USA",
+   "sub": "AMERICA",
+   "value": 8133,
+   "value_text": "8,133",
+   "icon": "flag:USA",
+   "lines": [
+    "9.2 × INDIA",
+    "2.4 × GERMANY",
+    "UNBEATEN NO. 1"
+   ],
+   "vname": "USA"
+  }
+ ]
+}

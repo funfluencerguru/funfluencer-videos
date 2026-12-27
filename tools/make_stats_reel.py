@@ -433,6 +433,10 @@ def draw_flag(im, code, Z):
         d.rectangle([fh * 2 / 9, 0, fh * 3 / 9, fh * 5 / 9], fill=Wt); d.rectangle([0, fh * 2 / 9, fh * 5 / 9, fh * 3 / 9], fill=Wt)
     elif c in ("RUS",): H([Wt, (0, 57, 166), (213, 43, 30)])
     elif c in ("IDN", "INA"): H([(206, 17, 38), Wt])
+    elif c in ("POL",): H([Wt, (220, 20, 60)])
+    elif c in ("SUI", "CHE"):  # Switzerland: white cross on red
+        f.paste((218, 41, 28), [0, 0, fw, fh]); cx, cy, r, t = fw / 2, fh / 2, fh * 0.32, fh * 0.1
+        d.rectangle([cx - r, cy - t, cx + r, cy + t], fill=Wt); d.rectangle([cx - t, cy - r, cx + t, cy + r], fill=Wt)
     elif c in ("BRA",):
         f.paste((0, 156, 59), [0, 0, fw, fh]); d.polygon([(fw * 0.08, fh / 2), (fw / 2, fh * 0.08), (fw * 0.92, fh / 2), (fw / 2, fh * 0.92)], fill=(255, 223, 0))
         r = fh * 0.24; d.ellipse([fw / 2 - r, fh / 2 - r, fw / 2 + r, fh / 2 + r], fill=(0, 39, 118))
