@@ -505,6 +505,44 @@ def draw_flag(im, code, Z):
     im.paste(f, ((Z - fw) // 2, (Z - fh) // 2), m)
     ImageDraw.Draw(im).rounded_rectangle([(Z - fw) // 2, (Z - fh) // 2, (Z + fw) // 2 - 1, (Z + fh) // 2 - 1], int(fh * 0.12), outline=(60, 40, 20), width=max(2, Z // 80))
 
+def draw_planet(name, Z):
+    """Drawn planet badge (shaded sphere, bands/craters/rings, small stars). Not to scale."""
+    import numpy as np
+    S = 480; rng = np.random.default_rng(sum(map(ord, name))); yy, xx = np.mgrid[0:S, 0:S].astype(np.float32)
+    ringed = name == "saturn"; R = S * (0.25 if ringed else 0.34); tilt = -0.35 if ringed else (1.35 if name == "uranus" else -0.12)
+    x, y = (xx - S / 2) / R, (yy - S / 2) / R; ct, st = math.cos(tilt), math.sin(tilt); px, py = x * ct + y * st, -x * st + y * ct
+    rr = np.sqrt(x * x + y * y); z = np.sqrt(np.clip(1 - rr ** 2, 0, 1)); nz = np.zeros((S, S), np.float32)
+    for k in (3, 6, 12, 24):  # smooth cloud / terrain noise
+        g = Image.fromarray(rng.random((k + 1, k + 1)).astype(np.float32)).resize((S, S), Image.BICUBIC); nz += (np.asarray(g) - 0.5) * (3.0 / k) ** 0.6
+    pal = {"mercury": [(120, 112, 106), (190, 180, 168)], "venus": [(205, 140, 60), (250, 220, 150)], "earth": [(25, 85, 175), (55, 135, 215)], "mars": [(150, 60, 30), (232, 130, 76)],
+           "jupiter": [(170, 105, 66), (246, 226, 196)], "saturn": [(196, 156, 96), (248, 226, 172)], "uranus": [(120, 205, 215), (190, 240, 242)], "neptune": [(35, 75, 200), (95, 150, 250)]}
+    c0, c1 = (np.array(c, np.float32) for c in pal.get(name, pal["mercury"]))
+    band = {"jupiter": 0.5 + 0.5 * np.sin(py * 15 + nz * 1.6), "saturn": 0.5 + 0.4 * np.sin(py * 13), "uranus": 0.5 + 0.2 * np.sin(py * 4), "neptune": 0.45 + 0.3 * np.sin(py * 7 + nz * 2),
+            "venus": 0.5 + 0.35 * np.sin(py * 6 + nz * 5)}.get(name, 0.5 + nz * 0.9)
+    col = c0 + (c1 - c0) * np.clip(band, 0, 1)[..., None]
+    if name == "earth":
+        col[nz > 0.12] = (70, 150, 70); col[np.abs(py) > 0.86] = (245, 250, 255); col[nz < -0.36] = (240, 246, 252)
+    if name == "mars": col[py < -0.88] = (250, 240, 232)
+    if name == "jupiter": col[((px - 0.35) / 0.25) ** 2 + ((py - 0.33) / 0.13) ** 2 < 1] = (200, 80, 50)
+    if name == "neptune": col[((px + 0.2) / 0.24) ** 2 + ((py - 0.2) / 0.1) ** 2 < 1] = (25, 50, 150)
+    if name == "mercury":
+        for _ in range(26):
+            a_, q, cr = rng.random() * 6.28, rng.random() ** 0.5 * 0.9, 0.04 + rng.random() * 0.1; dd = np.hypot(px - q * math.cos(a_), py - q * math.sin(a_)) / cr
+            col[dd < 1] *= 0.78; col[(dd >= 1) & (dd < 1.25)] *= 1.1
+    light = np.clip(-0.5 * x - 0.45 * y + 0.74 * z, 0, 1) * 0.95 + 0.2
+    sky = np.zeros((S, S, 3), np.float32) + (14, 18, 44)
+    for _ in range(45):
+        a_, b_ = rng.integers(4, S - 6, 2); sky[a_:a_ + 3, b_:b_ + 3] = 150 + rng.random() * 105
+    al = np.clip((1 - rr) * R / 1.5, 0, 1)[..., None]; out = sky * (1 - al) + col * light[..., None] * al
+    if name in ("saturn", "uranus"):
+        q = np.sqrt(px ** 2 + (py / 0.28) ** 2); front = (py > 0) | (rr > 1)
+        if ringed: k = ((q > 1.28) & (q < 1.8) & (np.abs(q - 1.6) > 0.025) & front) * 0.92; rc = np.array((232, 204, 150), np.float32) * (0.8 + 0.2 * np.sin(q * 40))[..., None]
+        else: k = ((np.abs(q - 1.32) < 0.02) & front) * 0.7; rc = np.array((215, 240, 245), np.float32)
+        k = k[..., None]; out = out * (1 - k) + rc * k
+    im = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).convert("RGBA")
+    m = Image.new("L", (S, S), 0); ImageDraw.Draw(m).ellipse([2, 2, S - 3, S - 3], fill=255); im.putalpha(m)
+    return im.resize((Z, Z), Image.LANCZOS)
+
 def item_art(slug, Z):
     """Drawn icon library. 'glyph:TEXT' draws short text (e.g. glyph:4G, glyph:₹). Add new icons here as new elif branches."""
     im = Image.new("RGBA", (Z, Z), (0, 0, 0, 0)); d = ImageDraw.Draw(im); u = Z / 100
@@ -517,6 +555,8 @@ def item_art(slug, Z):
         slug = "glyph:" + slug[4:7].upper()
     if slug.startswith("flag:"):
         draw_flag(im, slug[5:].upper(), Z); return im
+    if slug.startswith("planet:"):  # drawn planet on a dark sky: mercury venus earth mars jupiter saturn uranus neptune
+        return draw_planet(slug[7:].lower(), Z)
     if slug.startswith("glyph:"):
         g = slug[6:]; fs = int(46 * u)
         while fs > 10 and font("ExtraBold", fs).getlength(g) > 70 * u: fs -= 2

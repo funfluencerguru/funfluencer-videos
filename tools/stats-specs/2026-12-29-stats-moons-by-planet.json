@@ -1,0 +1,151 @@
+{
+ "slug": "moons-by-planet",
+ "date": "2026-12-29",
+ "out": "videos/2026-12-29-stats-moons-by-planet.mp4",
+ "cover_out": "images/2026-12-29-stats-moons-by-planet-cover.jpg",
+ "workdir": "/tmp/statsreel",
+ "theme": "space",
+ "intro": [
+  "KISKE PAAS",
+  "KITNE CHAAND?",
+  "Confirmed moons of all 8 planets (Dec 2026)"
+ ],
+ "header": "MOONS OF EVERY PLANET · 2026",
+ "outro": [
+  "MOONS BY PLANET",
+  "All 8 planets, confirmed moons"
+ ],
+ "question": "Which planet surprised you most?",
+ "twist": [
+  "THE TWIST:  Saturn 293 vs 163",
+  "All other 7 planets together have just 163 moons"
+ ],
+ "sources": "Sources: NASA Science, Wikipedia (MPC/JPL data) · confirmed moons, latest available 2026",
+ "value_caption": "CONFIRMED MOONS",
+ "count_fmt": "{:,.0f}",
+ "pillar_icon": "star",
+ "cover": {
+  "title": [
+   "PLANETS KE CHAAND",
+   "KISKE SABSE ZYADA?",
+   "8 planets · 456 moons"
+  ],
+  "hero": 2,
+  "pill": "EARTH: ONLY 1!",
+  "question": "Guess No. 1?"
+ },
+ "items": [
+  {
+   "small": "Closest to Sun",
+   "big": "MERCURY",
+   "sub": "BUDH",
+   "value": 0,
+   "value_text": "0",
+   "icon": "planet:mercury",
+   "lines": [
+    "SMALLEST PLANET",
+    "NO MOON",
+    "88-DAY YEAR"
+   ],
+   "vname": "MERCURY"
+  },
+  {
+   "small": "Hottest",
+   "big": "VENUS",
+   "sub": "SHUKRA",
+   "value": 0,
+   "value_text": "0",
+   "icon": "planet:venus",
+   "lines": [
+    "ABOUT 465°C",
+    "NO MOON",
+    "SPINS BACKWARD"
+   ],
+   "vname": "VENUS"
+  },
+  {
+   "small": "Our home",
+   "big": "EARTH",
+   "sub": "PRITHVI",
+   "value": 1,
+   "value_text": "1",
+   "icon": "planet:earth",
+   "lines": [
+    "THE MOON",
+    "APNA CHANDA",
+    "ONLY ONE!"
+   ],
+   "vname": "EARTH"
+  },
+  {
+   "small": "Red planet",
+   "big": "MARS",
+   "sub": "MANGAL",
+   "value": 2,
+   "value_text": "2",
+   "icon": "planet:mars",
+   "lines": [
+    "PHOBOS",
+    "DEIMOS",
+    "TINY MOONS"
+   ],
+   "vname": "MARS"
+  },
+  {
+   "small": "Farthest",
+   "big": "NEPTUNE",
+   "sub": "VARUN",
+   "value": 16,
+   "value_text": "16",
+   "icon": "planet:neptune",
+   "lines": [
+    "BIGGEST: TRITON",
+    "TRITON ORBITS",
+    "BACKWARD!"
+   ],
+   "vname": "NEPTUNE"
+  },
+  {
+   "small": "Tilted",
+   "big": "URANUS",
+   "sub": "ARUN",
+   "value": 29,
+   "value_text": "29",
+   "icon": "planet:uranus",
+   "lines": [
+    "BIGGEST:TITANIA",
+    "MANY NAMED FROM",
+    "SHAKESPEARE"
+   ],
+   "vname": "URANUS"
+  },
+  {
+   "small": "Biggest planet",
+   "big": "JUPITER",
+   "sub": "BRIHASPATI",
+   "value": 115,
+   "value_text": "115",
+   "icon": "planet:jupiter",
+   "lines": [
+    "GANYMEDE IS THE",
+    "BIGGEST MOON IN",
+    "SOLAR SYSTEM"
+   ],
+   "vname": "JUPITER"
+  },
+  {
+   "small": "Ring king",
+   "big": "SATURN",
+   "sub": "SHANI",
+   "value": 293,
+   "value_text": "293",
+   "icon": "planet:saturn",
+   "lines": [
+    "BIGGEST: TITAN",
+    "19 NEW MOONS",
+    "ADDED IN 2026"
+   ],
+   "vname": "SATURN"
+  }
+ ]
+}
