@@ -1,0 +1,30 @@
+{
+  "slug": "test-most-runs",
+  "date": "2026-12-30",
+  "out": "videos/2026-12-30-stats-test-most-runs.mp4",
+  "cover_out": "images/2026-12-30-stats-test-most-runs-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "cricket",
+  "intro": ["RUN KINGS", "TEST CRICKET TOP 10", "Most Test runs of all time (Dec 2026)"],
+  "header": "MOST TEST RUNS · TOP 10",
+  "outro": ["TEST RUN KINGS", "Top 10 of all time, Dec 2026"],
+  "question": "Root Sachin ka record todega?",
+  "twist": ["Root is just 1,406 runs from Sachin!", "About 17 more Tests at his career rate (est.)"],
+  "sources": "Sources: ESPNcricinfo, Yahoo Sports, SuperSport, Wikipedia · as of 29 Dec 2026",
+  "value_caption": "TEST RUNS",
+  "count_fmt": "{:,.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["RUN KINGS", "MOST TEST RUNS", "Top 10 of all time"], "hero": 9, "pill": "SACHIN: 15,921 RUNS!", "question": "Guess No. 2?"},
+  "items": [
+    {"small": "Mr Elegant", "big": "MAHELA", "sub": "SRI LANKA", "value": 11814, "value_text": "11,814", "icon": "flag:SL", "lines": ["149 TESTS", "1997-2014", "374 TOP SCORE"], "vname": "MAHELA"},
+    {"small": "Crab stance", "big": "CHANDERPAUL", "sub": "WEST INDIES", "value": 11867, "value_text": "11,867", "icon": "flag:WI", "lines": ["164 TESTS", "1994-2015", "30 HUNDREDS"], "vname": "SHIV"},
+    {"small": "The Prince", "big": "LARA", "sub": "WEST INDIES", "value": 11953, "value_text": "11,953", "icon": "flag:WI", "lines": ["131 TESTS", "1990-2006", "400* RECORD"], "vname": "LARA"},
+    {"small": "Left-hand class", "big": "SANGAKKARA", "sub": "SRI LANKA", "value": 12400, "value_text": "12,400", "icon": "flag:SL", "lines": ["134 TESTS", "2000-2015", "11 DOUBLE 100s"], "vname": "SANGA"},
+    {"small": "Chef", "big": "COOK", "sub": "ENGLAND", "value": 12472, "value_text": "12,472", "icon": "flag:ENG", "lines": ["161 TESTS", "2006-2018", "OPENER"], "vname": "COOK"},
+    {"small": "The Wall", "big": "DRAVID", "sub": "INDIA", "value": 13288, "value_text": "13,288", "icon": "flag:IND", "lines": ["164 TESTS", "1996-2012", "36 HUNDREDS"], "vname": "DRAVID"},
+    {"small": "Just 1 run more!", "big": "KALLIS", "sub": "SOUTH AFRICA", "value": 13289, "value_text": "13,289", "icon": "flag:SA", "lines": ["166 TESTS", "1995-2013", "+292 WICKETS"], "vname": "KALLIS"},
+    {"small": "Punter", "big": "PONTING", "sub": "AUSTRALIA", "value": 13378, "value_text": "13,378", "icon": "flag:AUS", "lines": ["168 TESTS", "1995-2012", "41 HUNDREDS"], "vname": "PONTING"},
+    {"small": "The chaser", "big": "ROOT", "sub": "ENGLAND", "value": 14515, "value_text": "14,515", "icon": "flag:ENG", "lines": ["STILL PLAYING", "SINCE 2012", "42 HUNDREDS"], "vname": "ROOT"},
+    {"small": "God of cricket", "big": "SACHIN", "sub": "INDIA", "value": 15921, "value_text": "15,921", "icon": "flag:IND", "lines": ["200 TESTS", "1989-2013", "51 HUNDREDS"], "vname": "SACHIN"}
+  ]
+}
