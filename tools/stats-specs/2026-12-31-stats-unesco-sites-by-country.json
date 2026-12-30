@@ -1,0 +1,179 @@
+{
+ "slug": "unesco-sites-by-country",
+ "date": "2026-12-31",
+ "out": "videos/2026-12-31-stats-unesco-sites-by-country.mp4",
+ "cover_out": "images/2026-12-31-stats-unesco-sites-by-country-cover.jpg",
+ "workdir": "/tmp/statsreel",
+ "theme": "world",
+ "intro": [
+  "TOP 10 DESH",
+  "SABSE ZYADA HERITAGE",
+  "Number of UNESCO World Heritage Sites"
+ ],
+ "header": "UNESCO SITES · TOP 10",
+ "outro": [
+  "TOP 10 BY UNESCO SITES",
+  "World Heritage Sites, 2026"
+ ],
+ "question": "Aapne kitni sites dekhi hain?",
+ "twist": [
+  "India beats UK, Russia & Mexico!",
+  "Sarnath became India's 45th site in July 2026"
+ ],
+ "sources": "Sources: UNESCO list data (via VizAtlas, StatRanker), PIB India · after July 2026 session",
+ "value_caption": "HERITAGE SITES",
+ "count_fmt": "{:,.0f}",
+ "pillar_icon": "star",
+ "cover": {
+  "title": [
+   "TOP 10 DESH",
+   "UNESCO HERITAGE",
+   "World Heritage Sites"
+  ],
+  "hero": 4,
+  "pill": "INDIA KA RANK?",
+  "question": "Guess No. 1?"
+ },
+ "items": [
+  {
+   "small": "No. 10",
+   "big": "IRAN",
+   "sub": "WEST ASIA",
+   "value": 30,
+   "value_text": "30",
+   "icon": "flag:IRN",
+   "lines": [
+    "30 SITES",
+    "PERSEPOLIS",
+    "YAZD CITY"
+   ],
+   "vname": "IRAN"
+  },
+  {
+   "small": "No. 9",
+   "big": "RUSSIA",
+   "sub": "LARGEST COUNTRY",
+   "value": 33,
+   "value_text": "33",
+   "icon": "flag:RUS",
+   "lines": [
+    "33 SITES",
+    "LAKE BAIKAL",
+    "RED SQUARE"
+   ],
+   "vname": "RUSSIA"
+  },
+  {
+   "small": "No. 8",
+   "big": "UK",
+   "sub": "UNITED KINGDOM",
+   "value": 35,
+   "value_text": "35",
+   "icon": "flag:UK",
+   "lines": [
+    "35 SITES",
+    "STONEHENGE",
+    "TOWER OF LONDON"
+   ],
+   "vname": "UK"
+  },
+  {
+   "small": "No. 7",
+   "big": "MEXICO",
+   "sub": "NORTH AMERICA",
+   "value": 36,
+   "value_text": "36",
+   "icon": "flag:MEX",
+   "lines": [
+    "36 SITES",
+    "CHICHEN ITZA",
+    "TEOTIHUACAN"
+   ],
+   "vname": "MEXICO"
+  },
+  {
+   "small": "No. 6",
+   "big": "INDIA",
+   "sub": "APNA DESH",
+   "value": 45,
+   "value_text": "45",
+   "icon": "flag:IND",
+   "lines": [
+    "45 SITES",
+    "TAJ MAHAL",
+    "NEW: SARNATH"
+   ],
+   "vname": "INDIA"
+  },
+  {
+   "small": "No. 5",
+   "big": "SPAIN",
+   "sub": "EUROPE",
+   "value": 50,
+   "value_text": "50",
+   "icon": "flag:ESP",
+   "lines": [
+    "50 SITES",
+    "ALHAMBRA",
+    "GAUDI'S WORKS"
+   ],
+   "vname": "SPAIN"
+  },
+  {
+   "small": "No. 4",
+   "big": "GERMANY",
+   "sub": "EUROPE",
+   "value": 55,
+   "value_text": "55",
+   "icon": "flag:GER",
+   "lines": [
+    "55 SITES",
+    "COLOGNE DOM",
+    "MUSEUM ISLAND"
+   ],
+   "vname": "GERMANY"
+  },
+  {
+   "small": "No. 3",
+   "big": "FRANCE",
+   "sub": "EUROPE",
+   "value": 56,
+   "value_text": "56",
+   "icon": "flag:FRA",
+   "lines": [
+    "56 SITES",
+    "VERSAILLES",
+    "MONT ST MICHEL"
+   ],
+   "vname": "FRANCE"
+  },
+  {
+   "small": "No. 2",
+   "big": "CHINA",
+   "sub": "ASIA'S NO. 1",
+   "value": 61,
+   "value_text": "61",
+   "icon": "flag:CHN",
+   "lines": [
+    "61 SITES",
+    "GREAT WALL",
+    "FORBIDDEN CITY"
+   ],
+   "vname": "CHINA"
+  },
+  {
+   "small": "No. 1",
+   "big": "ITALY",
+   "sub": "WORLD NO. 1",
+   "value": 62,
+   "value_text": "62",
+   "icon": "flag:ITA",
+   "lines": [
+    "62 SITES",
+    "COLOSSEUM",
+    "VENICE"
+   ],
+   "vname": "ITALY"
+  }
+ ]
+}

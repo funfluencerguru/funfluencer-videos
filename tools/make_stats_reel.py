@@ -467,7 +467,11 @@ def draw_flag(im, code, Z):
     elif c in ("NEP", "NPL"):
         f.paste(Wt, [0, 0, fw, fh]); d.polygon([(fw * 0.25, 0), (fw * 0.7, fh * 0.45), (fw * 0.4, fh * 0.45), (fw * 0.75, fh), (fw * 0.25, fh)], fill=(220, 20, 60), outline=(0, 56, 147))
     elif c in ("KEN",): H([K, R, G])
-    elif c in ("MEX",): V([(0, 104, 71), Wt, (206, 17, 38)])
+    elif c in ("MEX",): V([(0, 104, 71), Wt, (206, 17, 38)]); r = fh * 0.13; d.ellipse([fw / 2 - r, fh / 2 - r, fw / 2 + r, fh / 2 + r], outline=(90, 130, 60), width=max(2, int(fh / 30))); d.ellipse([fw / 2 - r * 0.55, fh / 2 - r * 0.75, fw / 2 + r * 0.55, fh / 2 + r * 0.45], fill=(130, 85, 45))
+    elif c in ("IRN", "IRI"):  # Iran: green-white-red with a simplified red centre emblem
+        H([(35, 159, 64), Wt, (218, 0, 0)]); cx, cy, r = fw / 2, fh / 2, fh * 0.12; em = (218, 0, 0); w = max(2, int(fh / 45))
+        d.arc([cx - r, cy - r, cx + r, cy + r], 300, 240, fill=em, width=w); d.arc([cx - r * 0.55, cy - r, cx + r * 0.55, cy + r], 300, 240, fill=em, width=w)
+        d.line([(cx, cy - r), (cx, cy + r)], fill=em, width=w)
     elif c in ("ESP",): H([(170, 21, 27), (241, 191, 0), (241, 191, 0), (170, 21, 27)])
     elif c in ("POR", "PRT"):
         f.paste((218, 41, 28), [0, 0, fw, fh]); d.rectangle([0, 0, fw * 0.4, fh], fill=(0, 102, 0))
