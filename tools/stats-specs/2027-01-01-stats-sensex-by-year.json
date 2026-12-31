@@ -1,0 +1,181 @@
+{
+ "slug": "sensex-by-year",
+ "date": "2027-01-01",
+ "out": "videos/2027-01-01-stats-sensex-by-year.mp4",
+ "cover_out": "images/2027-01-01-stats-sensex-by-year-cover.jpg",
+ "workdir": "/tmp/statsreel",
+ "theme": "money",
+ "pillar_icon": "coin",
+ "bg": {
+  "left_word": "",
+  "right_word": "",
+  "left_color": [
+   128,
+   78,
+   36
+  ],
+  "right_color": [
+   26,
+   84,
+   104
+  ],
+  "motif": "₹",
+  "seed": 9
+ },
+ "intro": [
+  "SENSEX SAFAR",
+  "100 SE 82,249 TAK!",
+  "Sensex level at year-end, 1979 to 2026"
+ ],
+ "header": "SENSEX · 1979 → 2026",
+ "outro": [
+  "SENSEX BY YEAR",
+  "1979 to 2026 · index points"
+ ],
+ "question": "2030 mein Sensex kitna hoga?",
+ "twist": [
+  "₹10,000 in 1979 = ₹82 LAKH now",
+  "But 2026 fell 3.5% · first red year since 2015"
+ ],
+ "sources": "Sources: BSE closes via Business Today, IBTimes, Business Standard, TopForeignStocks · index only",
+ "value_caption": "POINTS",
+ "count_fmt": "{:,.0f}",
+ "cover": {
+  "title": [
+   "SENSEX SAFAR",
+   "100 → 82,249",
+   "1979 to 2026"
+  ],
+  "hero": 8,
+  "pill": "₹10,000 → ₹82 LAKH!",
+  "question": "Guess 2030?"
+ },
+ "items": [
+  {
+   "small": "Base year",
+   "big": "APRIL 1979",
+   "sub": "STARTING POINT",
+   "value": 100,
+   "value_text": "100",
+   "icon": "img:piggy-bank",
+   "lines": [
+    "BASE = 100",
+    "LAUNCHED 1986",
+    "1 × START"
+   ],
+   "vname": "1979"
+  },
+  {
+   "small": "Year-end",
+   "big": "DEC 1991",
+   "sub": "REFORMS YEAR",
+   "value": 1908.85,
+   "value_text": "1,909",
+   "icon": "img:rupee-notes",
+   "lines": [
+    "19 × START",
+    "+82% IN 1991",
+    "ECONOMY OPENS"
+   ],
+   "vname": "1991"
+  },
+  {
+   "small": "Year-end",
+   "big": "DEC 1995",
+   "sub": "MOBILE ERA BEGINS",
+   "value": 3110.49,
+   "value_text": "3,110",
+   "icon": "img:ph_phone_keypad",
+   "lines": [
+    "31 × START",
+    "-21% IN 1995",
+    "A RED YEAR"
+   ],
+   "vname": "1995"
+  },
+  {
+   "small": "Year-end",
+   "big": "DEC 2000",
+   "sub": "DOT-COM BUST",
+   "value": 3972.12,
+   "value_text": "3,972",
+   "icon": "img:software",
+   "lines": [
+    "40 × START",
+    "-21% IN 2000",
+    "TECH CRASH"
+   ],
+   "vname": "2000"
+  },
+  {
+   "small": "Year-end",
+   "big": "DEC 2005",
+   "sub": "BULL RUN",
+   "value": 9397.93,
+   "value_text": "9,398",
+   "icon": "img:mumbai-gateway",
+   "lines": [
+    "94 × START",
+    "+42% IN 2005",
+    "RECORD CLOSE"
+   ],
+   "vname": "2005"
+  },
+  {
+   "small": "Year-end",
+   "big": "DEC 2010",
+   "sub": "20K CLUB",
+   "value": 20509.09,
+   "value_text": "20,509",
+   "icon": "img:ph_phone_3g",
+   "lines": [
+    "205 × START",
+    "+17% IN 2010",
+    "2× IN 5 YEARS"
+   ],
+   "vname": "2010"
+  },
+  {
+   "small": "Year-end",
+   "big": "DEC 2015",
+   "sub": "SLOW PHASE",
+   "value": 26117.54,
+   "value_text": "26,118",
+   "icon": "img:ph_phone_android",
+   "lines": [
+    "261 × START",
+    "-5% IN 2015",
+    "A RED YEAR"
+   ],
+   "vname": "2015"
+  },
+  {
+   "small": "Year-end",
+   "big": "DEC 2020",
+   "sub": "LOCKDOWN YEAR",
+   "value": 47751.33,
+   "value_text": "47,751",
+   "icon": "img:ph_phone_family",
+   "lines": [
+    "478 × START",
+    "+16% IN 2020",
+    "BIG COMEBACK"
+   ],
+   "vname": "2020"
+  },
+  {
+   "small": "Latest",
+   "big": "DEC 2026",
+   "sub": "31 DEC CLOSE",
+   "value": 82249.19,
+   "value_text": "82,249",
+   "icon": "sensex",
+   "lines": [
+    "822 × START",
+    "-3.5% IN 2026",
+    "2025: 85,221"
+   ],
+   "vname": "2026"
+  }
+ ]
+}
