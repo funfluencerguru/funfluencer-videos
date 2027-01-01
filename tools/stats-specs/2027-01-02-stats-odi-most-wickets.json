@@ -1,0 +1,30 @@
+{
+  "slug": "odi-most-wickets",
+  "date": "2027-01-02",
+  "out": "videos/2027-01-02-stats-odi-most-wickets.mp4",
+  "cover_out": "images/2027-01-02-stats-odi-most-wickets-cover.jpg",
+  "workdir": "/tmp/statsreel",
+  "theme": "cricket",
+  "intro": ["ODI WICKETS", "TOP 10 OF ALL TIME", "Most wickets in men's ODI cricket"],
+  "header": "MOST ODI WICKETS · TOP 10",
+  "outro": ["ODI WICKET KINGS", "Top 10 of all time"],
+  "question": "Will anyone ever cross 534?",
+  "twist": ["THE TWIST:  passed by the LAST ball!", "Malinga's final ODI ball (2019) took him past Kumble"],
+  "sources": "Sources: ESPNcricinfo, ICC, Wisden, myKhel · latest available, Jan 2027",
+  "value_caption": "ODI WICKETS",
+  "count_fmt": "{:.0f}",
+  "pillar_icon": "star",
+  "cover": {"title": ["ODI WICKETS", "TOP 10 BOWLERS", "Of all time"], "hero": 9, "pill": "ONLY 1 INDIAN!", "question": "Guess No. 1?"},
+  "items": [
+    {"small": "Only Indian here", "big": "KUMBLE", "sub": "INDIA", "value": 337, "value_text": "337", "icon": "flag:IND", "lines": ["271 ODIs", "1990-2007", "LEG-SPINNER"], "vname": "KUMBLE"},
+    {"small": "Yorker king", "big": "MALINGA", "sub": "SRI LANKA", "value": 338, "value_text": "338", "icon": "flag:SL", "lines": ["226 ODIs", "RETIRED 2019", "FAST BOWLER"], "vname": "MALINGA"},
+    {"small": "Pure pace", "big": "BRETT LEE", "sub": "AUSTRALIA", "value": 380, "value_text": "380", "icon": "flag:AUS", "lines": ["2000-2012", "9 FIVE-FORS", "FAST BOWLER"], "vname": "LEE"},
+    {"small": "Pigeon", "big": "McGRATH", "sub": "AUSTRALIA", "value": 381, "value_text": "381", "icon": "flag:AUS", "lines": ["AVERAGE 22.02", "1 MORE THAN LEE", "FAST BOWLER"], "vname": "McGRATH"},
+    {"small": "Mr Accurate", "big": "POLLOCK", "sub": "SOUTH AFRICA", "value": 393, "value_text": "393", "icon": "flag:SA", "lines": ["303 ODIs", "1996-2008", "ECONOMY 3.67"], "vname": "POLLOCK"},
+    {"small": "Boom Boom", "big": "AFRIDI", "sub": "PAKISTAN", "value": 395, "value_text": "395", "icon": "flag:PAK", "lines": ["398 ODIs", "BEST 7/12", "LEG-SPINNER"], "vname": "AFRIDI"},
+    {"small": "8 wickets, 1 ODI", "big": "VAAS", "sub": "SRI LANKA", "value": 400, "value_text": "400", "icon": "flag:SL", "lines": ["322 ODIs", "BEST 8/19", "LEFT-ARM PACE"], "vname": "VAAS"},
+    {"small": "Toe crusher", "big": "WAQAR", "sub": "PAKISTAN", "value": 416, "value_text": "416", "icon": "flag:PAK", "lines": ["262 ODIs", "13 FIVE-FORS", "FAST BOWLER"], "vname": "WAQAR"},
+    {"small": "Sultan of Swing", "big": "AKRAM", "sub": "PAKISTAN", "value": 502, "value_text": "502", "icon": "flag:PAK", "lines": ["356 ODIs", "500+ CLUB", "LEFT-ARM PACE"], "vname": "AKRAM"},
+    {"small": "No. 1 since 2009", "big": "MURALI", "sub": "SRI LANKA", "value": 534, "value_text": "534", "icon": "flag:SL", "lines": ["350 ODIs", "BEST 7/30", "OFF-SPINNER"], "vname": "MURALI"}
+  ]
+}
