@@ -1,0 +1,14 @@
+{
+ "sub": "Secret code todo, message batao! 🔐",
+ "rows": [
+  "{c} <span style=\"letter-spacing:3px\">CHAI</span> = <span style=\"letter-spacing:3px\">DIBJ</span>",
+  "{l} <span style=\"letter-spacing:3px\">LADDOO</span> = <span style=\"letter-spacing:3px\">MBEEPP</span>"
+ ],
+ "last": "<span style=\"letter-spacing:3px\">OBZB&nbsp;TBBM</span> = ?",
+ "icons": {
+  "c": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M38 20q-6-7 0-14M58 20q-6-7 0-14\" fill=\"none\" stroke=\"#111\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 28H78L69 94H31Z\" fill=\"#eaf6ff\" stroke=\"#111\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M25 42H75L69 94H31Z\" fill=\"#c9813f\" stroke=\"#111\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M39 52l3 32M61 52l-3 32\" stroke=\"#e9b27c\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+  "l": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#ffae1f\" stroke=\"#111\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"35\" cy=\"32\" r=\"4.5\" fill=\"#e07b00\"/><circle cx=\"55\" cy=\"26\" r=\"4.5\" fill=\"#e07b00\"/><circle cx=\"70\" cy=\"42\" r=\"4.5\" fill=\"#e07b00\"/><circle cx=\"28\" cy=\"52\" r=\"4.5\" fill=\"#e07b00\"/><circle cx=\"48\" cy=\"46\" r=\"4.5\" fill=\"#e07b00\"/><circle cx=\"62\" cy=\"60\" r=\"4.5\" fill=\"#e07b00\"/><circle cx=\"40\" cy=\"68\" r=\"4.5\" fill=\"#e07b00\"/><circle cx=\"58\" cy=\"77\" r=\"4.5\" fill=\"#e07b00\"/><circle cx=\"74\" cy=\"58\" r=\"4.5\" fill=\"#e07b00\"/><path d=\"M44 38l9-5M34 60l7 3M62 48l6 2\" stroke=\"#3f9b45\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+ },
+ "row_size": 66,
+ "row_h": 160
+}
